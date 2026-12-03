@@ -38,9 +38,27 @@ export type McqQuestion = QuestionBase & { type: "mcq"; options: string[]; answe
 export type TitaQuestion = QuestionBase & { type: "tita"; answer: number; unit?: string };    // typed numeric answer
 export type Question = McqQuestion | TitaQuestion;
 
+export type SetLevel = "easy" | "medium" | "hard" | "cat";
+
+/** Every chapter has 7 practice sets of 10 questions, graded as agreed on 3 Dec 2026. */
+export const SET_PLAN: { n: number; level: SetLevel; label: string; minutes: number; aim: string }[] = [
+  { n: 1, level: "easy", label: "Easy", minutes: 15, aim: "Direct use of the concept and formulas" },
+  { n: 2, level: "easy", label: "Easy", minutes: 15, aim: "Direct use of the concept and formulas" },
+  { n: 3, level: "medium", label: "Medium", minutes: 20, aim: "Two-step problems and common traps" },
+  { n: 4, level: "medium", label: "Medium", minutes: 20, aim: "Two-step problems and common traps" },
+  { n: 5, level: "hard", label: "Hard", minutes: 25, aim: "The concept combined with other chapters, longer working" },
+  { n: 6, level: "hard", label: "Hard", minutes: 25, aim: "The concept combined with other chapters, longer working" },
+  { n: 7, level: "cat", label: "CAT level", minutes: 20, aim: "Mixed difficulty at CAT timing, about 2 minutes a question" },
+];
+
+/** Score (as a share of the maximum) at which the next set is suggested. */
+export const NEXT_SET_AT = 0.7;
+
+export type TestSet = { n: number; questions: Question[] };
+
 export type ChapterContent = {
   section: string;  // SECTIONS slug
   chapter: string;  // chapter slug in that section
   note?: Note;
-  test?: { minutes: number; questions: Question[] };
+  sets?: TestSet[]; // only the sets written so far; the rest show as coming soon
 };

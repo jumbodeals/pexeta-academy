@@ -52,8 +52,8 @@ export default function TopicMap() {
                             {ct && (
                               <span className="mt-1 block text-sm">
                                 {ct.note && <Link href={url}>Note</Link>}
-                                {ct.note && ct.test && " · "}
-                                {ct.test && <Link href={`${url}/test`}>Test ({ct.test.questions.length} Qs)</Link>}
+                                {ct.note && ct.sets?.length && " · "}
+                                {ct.sets?.length ? <Link href={`${url}/test`}>Practice sets ({ct.sets.length} of 7 ready)</Link> : null}
                               </span>
                             )}
                           </td>

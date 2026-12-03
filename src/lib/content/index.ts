@@ -22,3 +22,11 @@ export function getChapterInfo(section: string, chapter: string) {
 export function chapterUrl(section: string, chapter: string) {
   return `/cat/${section}/${chapter}`;
 }
+
+export function getSet(section: string, chapter: string, n: number) {
+  return getContent(section, chapter)?.sets?.find((x) => x.n === n);
+}
+
+export function setUrl(section: string, chapter: string, n: number) {
+  return `${chapterUrl(section, chapter)}/test/${n}`;
+}

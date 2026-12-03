@@ -47,7 +47,7 @@ export default function Home() {
           <h2 className="text-xl font-bold">How it will work</h2>
           <ul className="mt-4 space-y-4 text-sm">
             <li className="flex gap-3"><MapIcon className="shrink-0 text-brand" size={20} /><span><strong>Topic map.</strong> Every section broken into chapters. Live now.</span></li>
-            <li className="flex gap-3"><ClipboardCheck className="shrink-0 text-brand" size={20} /><span><strong>Chapter-wise tests.</strong> Short timed tests with worked solutions. First one live: <Link href="/cat/qa/percentages/test" className="text-brand underline">Percentages</Link>.</span></li>
+            <li className="flex gap-3"><ClipboardCheck className="shrink-0 text-brand" size={20} /><span><strong>7 practice sets per chapter.</strong> Easy to CAT level, timed, with worked solutions. First chapter live: <Link href="/cat/qa/percentages/test" className="text-brand underline">Percentages</Link>.</span></li>
             <li className="flex gap-3"><CalendarDays className="shrink-0 text-brand" size={20} /><span><strong>Study calendar.</strong> Plan each day of the week and schedule your tests. Coming soon.</span></li>
           </ul>
         </div>

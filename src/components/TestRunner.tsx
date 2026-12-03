@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
-import { CheckCircle2, Clock, Printer, RotateCcw, XCircle } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, CheckCircle2, Clock, Printer, RotateCcw, XCircle } from "lucide-react";
 import Inline from "./Inline";
 
 export type PublicQuestion =
@@ -35,7 +36,19 @@ function Lines({ text }: { text: string }) {
   return <>{text.split("\n").map((l, i) => <p key={i} className="my-1.5 leading-7"><Inline text={l} /></p>)}</>;
 }
 
-export default function TestRunner({ questions, minutes, title }: { questions: PublicQuestion[]; minutes: number; title: string }) {
+type Props = {
+  questions: PublicQuestion[];
+  minutes: number;
+  title: string;
+  storageKey: string;               // where this set's best score is kept in the browser
+  next?: { href: string; label: string; ready: boolean };
+  nextAt: number;                   // share of max score at which the next set is suggested
+  hubHref: string;
+};
+
+export function bestKey(k: string) { return `pexeta-academy:best:${k}`; }
+
+export default function TestRunner({ questions, minutes, title, storageKey, next, nextAt, hubHref }: Props) {
   const [answers, setAnswers] = useState<Answer[]>(() => questions.map(() => undefined));
   const [current, setCurrent] = useState(0);
   const [started, setStarted] = useState(false);
@@ -64,6 +77,17 @@ export default function TestRunner({ questions, minutes, title }: { questions: P
     });
     return { score, right, wrong, skipped, max: questions.length * MARK_RIGHT };
   }, [answers, questions]);
+
+  // Keep the best score for this set in this browser only (used on the sets page).
+  useEffect(() => {
+    if (!submitted) return;
+    try {
+      const k = bestKey(storageKey);
+      const prev = Number(localStorage.getItem(k) ?? "-999");
+      if (result.score > prev) localStorage.setItem(k, String(result.score));
+    } catch { /* storage unavailable: ignore */ }
+  }, [submitted, storageKey, result.score]);
+
 
   function setAnswer(i: number, a: Answer) {
     setAnswers((prev) => prev.map((x, j) => (j === i ? a : x)));
@@ -109,9 +133,26 @@ export default function TestRunner({ questions, minutes, title }: { questions: P
           <p className="mt-4 text-sm text-muted">
             Accuracy {result.right + result.wrong ? Math.round((result.right / (result.right + result.wrong)) * 100) : 0}% of attempted questions · Time used {mmss(used)}
           </p>
+          {(() => {
+            const passed = result.score >= result.max * nextAt;
+            return (
+              <div className={`mt-5 rounded-xl p-4 text-[15px] print:hidden ${passed ? "bg-emerald-50" : "bg-orange-50"}`}>
+                {passed ? (
+                  next ? (
+                    next.ready
+                      ? <>Well done: you scored {Math.round(nextAt * 100)}% or more. Move on to <Link href={next.href} className="font-semibold text-brand underline">{next.label}</Link>.</>
+                      : <>Well done: you scored {Math.round(nextAt * 100)}% or more. {next.label} is being written; meanwhile try another chapter from the <Link href="/cat/topic-map" className="font-semibold text-brand underline">topic map</Link>.</>
+                  ) : <>Well done: you have finished the last set of this chapter.</>
+                ) : (
+                  <>Aim for {Math.round(nextAt * 100)}% ({Math.ceil(result.max * nextAt)} marks) before moving on. Read the solutions below, then take this set again.</>
+                )}
+              </div>
+            );
+          })()}
           <div className="mt-5 flex flex-wrap gap-3 print:hidden">
             <button onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 font-semibold text-white hover:bg-brand-dark"><Printer size={16} /> Print or save as PDF</button>
             <button onClick={restart} className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-semibold text-brand hover:border-brand"><RotateCcw size={16} /> Take it again</button>
+            <Link href={hubHref} className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-semibold text-brand hover:border-brand">All 7 sets <ArrowRight size={16} /></Link>
           </div>
           <p className="mt-2 text-xs text-muted print:hidden">To save a PDF, choose &ldquo;Save as PDF&rdquo; as the printer in the print window.</p>
         </div>

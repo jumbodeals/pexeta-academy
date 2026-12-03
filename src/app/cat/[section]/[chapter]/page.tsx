@@ -42,14 +42,15 @@ export default async function ChapterNote({ params }: P) {
     mainEntityOfPage: `${SITE_URL}${url}`,
   };
 
-  const TestCta = () => content.test ? (
+  const ready = content.sets?.length ?? 0;
+  const TestCta = () => ready ? (
     <div className="not-prose my-8 flex flex-col items-start gap-3 rounded-2xl bg-gradient-to-br from-indigo-800 to-violet-600 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
       <div>
-        <p className="text-lg font-bold">{info.chapter.name}: chapter test</p>
-        <p className="text-sm text-indigo-100">{content.test.questions.length} original questions · {content.test.minutes} minutes · worked solutions</p>
+        <p className="text-lg font-bold">Practise {info.chapter.name.toLowerCase()}: 7 graded sets</p>
+        <p className="text-sm text-indigo-100">10 original questions per set, from easy to CAT level · {ready} of 7 sets ready · worked solutions</p>
       </div>
       <Link href={`${url}/test`} className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-semibold text-brand-dark" style={{ textDecoration: "none" }}>
-        <ClipboardCheck size={18} /> Take the test
+        <ClipboardCheck size={18} /> Start practising
       </Link>
     </div>
   ) : null;
