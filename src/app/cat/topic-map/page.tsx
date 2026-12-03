@@ -3,6 +3,7 @@ import Link from "next/link";
 import EditorBox from "@/components/EditorBox";
 import Sources from "@/components/Sources";
 import { CAT_CHECKED, CAT_SOURCES, SECTIONS, chapterCount, fmtDate } from "@/lib/cat";
+import { chapterUrl, getContent } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "CAT topic map: every chapter in VARC, DILR and QA",
@@ -20,7 +21,7 @@ export default function TopicMap() {
       <p>
         The IIMs do not publish a chapter-wise CAT syllabus, and the CAT 2026 information bulletin makes no statement about one.
         This map is our own way of breaking the three sections into {total} chapters, so you can see the whole exam on one page and
-        tick chapters off as you go. Each chapter will get a short note and a chapter-wise practice test.
+        tick chapters off as you go. Each chapter gets a short note and a chapter-wise practice test; chapters with a link are ready, and more are added every week.
       </p>
       <nav className="not-prose my-4 flex flex-wrap gap-2 text-sm">
         {SECTIONS.map((s) => (
@@ -41,12 +42,25 @@ export default function TopicMap() {
                 <table>
                   <thead><tr><th style={{ width: "34%" }}>Chapter</th><th>What it covers</th></tr></thead>
                   <tbody>
-                    {g.chapters.map((c) => (
-                      <tr key={c.slug} id={`${s.slug}-${c.slug}`}>
-                        <td><strong>{c.name}</strong></td>
-                        <td>{c.covers}</td>
-                      </tr>
-                    ))}
+                    {g.chapters.map((c) => {
+                      const ct = getContent(s.slug, c.slug);
+                      const url = chapterUrl(s.slug, c.slug);
+                      return (
+                        <tr key={c.slug} id={`${s.slug}-${c.slug}`}>
+                          <td>
+                            <strong>{ct?.note ? <Link href={url}>{c.name}</Link> : c.name}</strong>
+                            {ct && (
+                              <span className="mt-1 block text-sm">
+                                {ct.note && <Link href={url}>Note</Link>}
+                                {ct.note && ct.test && " · "}
+                                {ct.test && <Link href={`${url}/test`}>Test ({ct.test.questions.length} Qs)</Link>}
+                              </span>
+                            )}
+                          </td>
+                          <td>{c.covers}</td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
