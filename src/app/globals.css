@@ -31,3 +31,10 @@ body { color: var(--color-ink); background: var(--color-paper); }
 /* Grid children may shrink below their content's width, so wide tables scroll inside their box on phones. */
 .grid > * { min-width: 0; }
 .prose-academy { overflow-wrap: anywhere; }
+
+/* Printing (e.g. test results saved as PDF): plain white page, cards kept whole. */
+@media print {
+  body { background: #fff; }
+  .print-card { box-shadow: none !important; break-inside: avoid; page-break-inside: avoid; margin-bottom: 12px; border: 1px solid #ccc; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

@@ -4,7 +4,7 @@ import { SECTIONS } from "@/lib/cat";
 
 export default function Footer() {
   return (
-    <footer className="mt-16 bg-navy text-sm text-slate-300">
+    <footer className="print:hidden mt-16 bg-navy text-sm text-slate-300">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-4">
         <div>
           <p className="text-xl font-black text-white">pexeta<span className="text-indigo-300">.academy</span></p>

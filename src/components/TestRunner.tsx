@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
-import { CheckCircle2, Clock, RotateCcw, XCircle } from "lucide-react";
+import { CheckCircle2, Clock, Printer, RotateCcw, XCircle } from "lucide-react";
 import Inline from "./Inline";
 
 export type PublicQuestion =
@@ -35,12 +35,17 @@ function Lines({ text }: { text: string }) {
   return <>{text.split("\n").map((l, i) => <p key={i} className="my-1.5 leading-7"><Inline text={l} /></p>)}</>;
 }
 
-export default function TestRunner({ questions, minutes }: { questions: PublicQuestion[]; minutes: number }) {
+export default function TestRunner({ questions, minutes, title }: { questions: PublicQuestion[]; minutes: number; title: string }) {
   const [answers, setAnswers] = useState<Answer[]>(() => questions.map(() => undefined));
   const [current, setCurrent] = useState(0);
   const [started, setStarted] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [left, setLeft] = useState(minutes * 60);
+  const [takenAt, setTakenAt] = useState<string>("");
+
+  useEffect(() => {
+    if (submitted && !takenAt) setTakenAt(new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }));
+  }, [submitted, takenAt]);
 
   useEffect(() => {
     if (!started || submitted) return;
@@ -68,6 +73,7 @@ export default function TestRunner({ questions, minutes }: { questions: PublicQu
     setAnswers(questions.map(() => undefined));
     setCurrent(0);
     setSubmitted(false);
+    setTakenAt("");
     setLeft(minutes * 60);
     setStarted(true);
   }
@@ -91,7 +97,8 @@ export default function TestRunner({ questions, minutes }: { questions: PublicQu
     const used = minutes * 60 - left;
     return (
       <div className="space-y-6">
-        <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:p-8">
+        <div className="print-card rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:p-8">
+          <p className="hidden text-sm print:block">Pexeta Academy · {title} · Taken {takenAt} · pexeta.academy</p>
           <h2 className="text-xl font-bold">Your result</h2>
           <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
             <Stat label="Score" value={`${result.score} / ${result.max}`} />
@@ -102,7 +109,11 @@ export default function TestRunner({ questions, minutes }: { questions: PublicQu
           <p className="mt-4 text-sm text-muted">
             Accuracy {result.right + result.wrong ? Math.round((result.right / (result.right + result.wrong)) * 100) : 0}% of attempted questions · Time used {mmss(used)}
           </p>
-          <button onClick={restart} className="mt-5 inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-semibold text-brand hover:border-brand"><RotateCcw size={16} /> Take it again</button>
+          <div className="mt-5 flex flex-wrap gap-3 print:hidden">
+            <button onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 font-semibold text-white hover:bg-brand-dark"><Printer size={16} /> Print or save as PDF</button>
+            <button onClick={restart} className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-semibold text-brand hover:border-brand"><RotateCcw size={16} /> Take it again</button>
+          </div>
+          <p className="mt-2 text-xs text-muted print:hidden">To save a PDF, choose &ldquo;Save as PDF&rdquo; as the printer in the print window.</p>
         </div>
 
         {questions.map((q, i) => {
@@ -112,7 +123,7 @@ export default function TestRunner({ questions, minutes }: { questions: PublicQu
             : q.type === "mcq" ? q.options[answers[i] as number] : String(answers[i]);
           const right = q.type === "mcq" ? q.options[q.answer] : `${q.answer.toLocaleString("en-IN")}${q.unit ? " " + q.unit : ""}`;
           return (
-            <div key={q.id} className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line">
+            <div key={q.id} className="print-card rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line">
               <p className="flex items-center gap-2 text-sm font-semibold">
                 {c === true ? <CheckCircle2 size={18} className="text-emerald-600" /> : c === false ? <XCircle size={18} className="text-red-600" /> : <span className="h-[18px] w-[18px] rounded-full border-2 border-slate-300" />}
                 Question {i + 1} · {q.type === "mcq" ? "Multiple choice" : "Type in the answer"} · {q.difficulty}

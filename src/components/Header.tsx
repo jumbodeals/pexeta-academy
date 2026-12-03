@@ -3,7 +3,7 @@ import { BellRing, GraduationCap, Map as MapIcon } from "lucide-react";
 
 export default function Header() {
   return (
-    <header>
+    <header className="print:hidden">
       <div className="bg-navy text-xs text-slate-300">
         <div className="mx-auto max-w-6xl px-4 py-2 text-center">
           Original questions and notes · Dates linked to official notices · Not affiliated with the IIMs

@@ -37,12 +37,12 @@ export default async function ChapterTest({ params }: P) {
   );
   return (
     <div className="mx-auto my-6 max-w-3xl">
-      <p className="text-sm font-semibold text-brand">
+      <p className="text-sm font-semibold text-brand print:hidden">
         <Link href="/cat/topic-map">CAT topic map</Link> › {info.section.code} › {content.note ? <Link href={chapterUrl(section, chapter)}>{info.chapter.name}</Link> : info.chapter.name}
       </p>
       <h1 className="headline mt-1 text-3xl font-bold sm:text-4xl">{info.chapter.name}: chapter test</h1>
-      <p className="mt-2 mb-5 text-muted">Original questions written for Pexeta Academy. {content.note && <>New to the topic? <Link href={chapterUrl(section, chapter)} className="text-brand underline">Read the note first</Link>.</>}</p>
-      <TestRunner questions={questions} minutes={content.test.minutes} />
+      <p className="mt-2 mb-5 text-muted print:hidden">Original questions written for Pexeta Academy. {content.note && <>New to the topic? <Link href={chapterUrl(section, chapter)} className="text-brand underline">Read the note first</Link>.</>}</p>
+      <TestRunner questions={questions} minutes={content.test.minutes} title={`CAT ${info.section.code} · ${info.chapter.name} chapter test`} />
     </div>
   );
 }
