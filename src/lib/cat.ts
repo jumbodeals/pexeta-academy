@@ -2,7 +2,7 @@
 // Rule: every date or rule shown here comes from an official notice or is credited to its source.
 import type { Source } from "./types";
 
-export const CAT_CHECKED = "2026-12-03"; // date the facts below were last checked
+export const CAT_CHECKED = "2026-12-06"; // date the facts below were last checked
 
 export const OFFICIAL_SITE = "https://iimcat.ac.in";
 
@@ -41,6 +41,10 @@ export const CAT_SOURCES: Record<string, Source> = {
     title: "CAT exam pattern: multiple-choice and type-in-the-answer (TITA) questions (PW)",
     url: "https://www.pw.live/mba/exams/cat-exam-pattern",
   },
+  answerKey2026: {
+    title: "CAT 2026 answer key released, response sheet out; objections 8 to 10 December (CareerIndia, 3 Dec 2026)",
+    url: "https://www.careerindia.com/news/cat-2026-answer-key-released-response-sheet-out-at-iimcat-ac-in-069585.html",
+  },
   answerKey2025: {
     title: "CAT 2025 answer key released on 4 December 2025 (PW)",
     url: "https://www.pw.live/mba/exams/cat-answer-key-2025",
@@ -71,7 +75,8 @@ export type Update = {
 
 /** Newest first. Add one row whenever the official site posts a notice. */
 export const CAT_2026_UPDATES: Update[] = [
-  { date: "2026-12-03", title: "Response sheet and answer key: watch the candidate login", detail: "Once released, the CAT 2026 response sheet and provisional answer key appear inside each candidate's login on iimcat.ac.in, with a short window to raise objections. For reference, the CAT 2025 answer key came out on 4 December 2025, four days after that exam.", status: "next", source: "answerKey2025" },
+  { date: "2026-12-08", title: "Objection window for the answer key", detail: "Candidates can raise objections to the provisional answer key from 12 noon on 8 December 2026 until 11:55 p.m. on 10 December 2026, through their login on iimcat.ac.in. The final answer key and the result follow after objections are reviewed.", status: "next", source: "answerKey2026" },
+  { date: "2026-12-03", title: "Provisional answer key and response sheets released", detail: "IIM Indore released the CAT 2026 provisional answer key and candidates' response sheets on 3 December 2026, inside each candidate's login on iimcat.ac.in.", status: "done", source: "answerKey2026" },
   { date: "2026-11-29", title: "CAT 2026 held", detail: "The test was held on Sunday, 29 November 2026, in three sessions.", status: "done", source: "bulletin" },
   { date: "2026-11-04", title: "Admit cards released", detail: "Admit cards could be downloaded from 4 November 2026 until 29 November 2026.", status: "done", source: "bulletin" },
   { date: "2026-09-24", title: "Fee payment window closed", detail: "IIM Indore extended the fee payment date to 24 September 2026 for candidates who registered by 22 September.", status: "done", source: "feeExtension" },
