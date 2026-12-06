@@ -1,9 +1,10 @@
 // lib/content/index.ts: every chapter that has a note or a test. Add new chapters here.
 import type { ChapterContent } from "./types";
 import { qaPercentages } from "./qa-percentages";
+import { qaProfitLossDiscount } from "./qa-profit-loss-discount";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
