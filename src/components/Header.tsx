@@ -35,6 +35,7 @@ export default function Header() {
           <Link href="/cat" className="px-3 py-3 hover:bg-white/10">CAT</Link>
           <Link href="/cat/topic-map" className="px-3 py-3 hover:bg-white/10">Topic map</Link>
           <Link href="/cat/updates" className="px-3 py-3 hover:bg-white/10">Stay updated</Link>
+          <Link href="/blog" className="px-3 py-3 hover:bg-white/10">Blog</Link>
           <span className="px-3 py-3 text-white/50" title="Coming after CAT">Bank exams (soon)</span>
           <Link href="/about" className="px-3 py-3 hover:bg-white/10">About</Link>
         </div>

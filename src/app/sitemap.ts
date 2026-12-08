@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { CAT_CHECKED } from "@/lib/cat";
 import { CONTENT, chapterUrl, setUrl } from "@/lib/content";
+import { BLOG_CATEGORIES, BLOG_POSTS, blogCategoryUrl, blogUrl, postsIn } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = ["", "/cat", "/cat/topic-map", "/cat/updates", "/about", "/editorial-policy", "/author/balasubramanian-va", "/contact", "/privacy", "/terms", "/disclaimer"];
@@ -16,5 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
     return out;
   });
-  return [...base, ...chapters];
+  const blog: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/blog` },
+    ...BLOG_CATEGORIES.filter((c) => postsIn(c.slug).length > 0).map((c) => ({ url: `${SITE_URL}${blogCategoryUrl(c.slug)}` })),
+    ...BLOG_POSTS.map((p) => ({ url: `${SITE_URL}${blogUrl(p.slug)}`, lastModified: p.dateModified })),
+  ];
+  return [...base, ...chapters, ...blog];
 }

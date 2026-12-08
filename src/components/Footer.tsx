@@ -16,6 +16,7 @@ export default function Footer() {
           <ul className="mt-2 space-y-1">
             <li><Link href="/cat/updates" className="hover:text-white">CAT 2026 updates</Link></li>
             <li><Link href="/cat/topic-map" className="hover:text-white">Topic map</Link></li>
+            <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
             {SECTIONS.map((s) => <li key={s.slug}><Link href={`/cat/topic-map#${s.slug}`} className="hover:text-white">{s.code}: {s.name}</Link></li>)}
           </ul>
         </div>
