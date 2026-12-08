@@ -1,9 +1,10 @@
-// lib/blog/types.ts: the Pexeta Academy blog (colleges, admissions, GD-WAT-PI, comparisons, CAT explainers).
+// lib/blog/types.ts: the Pexeta Academy blog (admissions, GD-WAT-PI, comparisons, CAT explainers).
+// College profiles are a separate section (/colleges), not a blog category.
 // Same block model as the chapter notes, plus FAQs and a mandatory Sources list.
 import type { Block } from "../content/types";
 import type { Source } from "../types";
 
-export type BlogCategorySlug = "colleges" | "admissions" | "gd-wat-pi" | "compare" | "cat-explained";
+export type BlogCategorySlug = "admissions" | "gd-wat-pi" | "compare" | "cat-explained";
 
 export type BlogCategory = {
   slug: BlogCategorySlug;
@@ -18,12 +19,6 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     name: "Admissions & cut-offs",
     intro: "How each institute shortlists and selects after CAT: eligibility, cut-offs, application rating, weights in the final score, and the dates. Every figure comes from the institute's own admission policy, linked.",
     covers: ["Admission policy explainers, one institute at a time", "CAT cut-offs as published by the institute", "Shortlist and final-selection weights", "Admission calendars"],
-  },
-  {
-    slug: "colleges",
-    name: "College profiles",
-    intro: "One page per business school: programmes, intake, fees and placements, taken from the school's official website, fee notice and placement report.",
-    covers: ["Programme, batch size and campus", "Fees from the official fee notice", "Placement figures from the audited placement report", "Selection process at a glance"],
   },
   {
     slug: "gd-wat-pi",
