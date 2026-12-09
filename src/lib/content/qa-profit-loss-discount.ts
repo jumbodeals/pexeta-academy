@@ -2,6 +2,7 @@
 import type { ChapterContent } from "./types";
 
 const LOG = { written: "2026-12-06", by: "Pexeta Academy (drafted with AI assistance, answers verified by calculation)", basis: "Original; written from our topic map, no past paper or coaching material used" };
+const LOG7 = { ...LOG, written: "2026-12-09" };
 
 export const qaProfitLossDiscount: ChapterContent = {
   section: "qa",
@@ -466,6 +467,71 @@ export const qaProfitLossDiscount: ChapterContent = {
           stem: "A TV costs a dealer ₹24,000. He marks it up by x% and then gives a discount of (x/2)%, making a profit of ₹2,880. If the mark-up is less than 50%, what is x?",
           answer: 40, unit: "%",
           solution: "Profit = 2,880 / 24,000 = 12%. With y = x/100: (1 + y)(1 − y/2) = 1.12.\n1 + y/2 − y²/2 = 1.12, so y² − y + 0.24 = 0, giving y = 0.4 or 0.6.\nThe mark-up is under 50%, so x = **40**. Check: 1.4 × 0.8 = 1.12.",
+        },
+      ],
+    },
+    {
+      n: 7,
+      questions: [
+        {
+          id: "qa-pld-061", type: "tita", difficulty: "easy", log: LOG7,
+          stem: "A dealer sells a refrigerator for ₹18,400 at a profit of 15%. What did it cost him, in rupees?",
+          answer: 16000,
+          solution: "SP = CP × 1.15, so CP = 18,400 / 1.15 = **₹16,000**.",
+        },
+        {
+          id: "qa-pld-062", type: "mcq", difficulty: "medium", log: LOG7,
+          stem: "Goods are marked 60% above cost and sold after two successive discounts of 25% and 10%. What is the profit percentage?",
+          options: ["8%", "10%", "20%", "25%"], answer: 0,
+          solution: "SP = CP × 1.60 × 0.75 × 0.90 = 1.08 × CP.\nThe profit is **8%**. The trap is 60 − 35 = 25%: discounts and mark-ups multiply.",
+        },
+        {
+          id: "qa-pld-063", type: "mcq", difficulty: "medium", log: LOG7,
+          stem: "A merchant's profit is 30% of his selling price. His cost rises by 26% while the selling price stays the same. What is his profit now, as a percentage of the selling price?",
+          options: ["4%", "11.8%", "13.38%", "16.86%"], answer: 1,
+          solution: "Take SP = 100, so CP = 70. New CP = 70 × 1.26 = 88.2.\nProfit = 11.8 on a selling price of 100: **11.8%** of SP. (13.38% is the same profit measured on the new cost.)",
+        },
+        {
+          id: "qa-pld-064", type: "tita", difficulty: "medium", log: LOG7,
+          stem: "A trader buys 50 kg of sugar for ₹2,000. 10% of it is spoiled and cannot be sold. At what price per kg, in rupees, must he sell the rest to make a profit of 26% on his whole outlay?",
+          answer: 56,
+          solution: "He needs 2,000 × 1.26 = 2,520 in total.\nHe can sell 50 × 0.9 = 45 kg, so the price must be 2,520 / 45 = **₹56** a kg.",
+        },
+        {
+          id: "qa-pld-065", type: "tita", difficulty: "medium", log: LOG7,
+          stem: "A retailer makes a profit of 25% on cost. He raises his selling price by 8%, but his cost goes up by 20%. What is his new profit percentage?",
+          answer: 12.5, unit: "%",
+          solution: "Take CP = 100, so SP = 125.\nNew SP = 125 × 1.08 = 135. New CP = 120.\nProfit = 15 / 120 = **12.5%**.",
+        },
+        {
+          id: "qa-pld-066", type: "tita", difficulty: "medium", log: LOG7,
+          stem: "At a discount of 15% on the marked price, a seller makes a profit of ₹120. At a discount of 25%, he makes a loss of ₹60. What is the cost price in rupees?",
+          answer: 1410,
+          solution: "0.85M − C = 120 and C − 0.75M = 60. Adding: 0.10M = 180, so M = 1,800.\nC = 0.85 × 1,800 − 120 = 1,530 − 120 = **₹1,410**.\nCheck: 0.75 × 1,800 = 1,350, a loss of 60.",
+        },
+        {
+          id: "qa-pld-067", type: "mcq", difficulty: "hard", log: LOG7,
+          stem: "A grocer uses a 960 g weight in place of 1 kg, and also sells at 4% below his cost price per kg. What is his overall result?",
+          options: ["No profit, no loss", "A loss of 4%", "A profit of 0.16%", "A profit of about 4.17%"], answer: 0,
+          solution: "Take cost = ₹1 a kg, so 960 g costs him 0.96.\nHe charges 0.96 for each 'kilo' (4% below cost) and hands over 960 g, which cost him 0.96.\nRevenue equals cost: **no profit, no loss**.",
+        },
+        {
+          id: "qa-pld-068", type: "mcq", difficulty: "hard", log: LOG7,
+          stem: "Two shirts cost ₹2,000 together. One is sold at a 15% profit and the other at a 10% loss, and the two together sell for ₹2,045. What did the first shirt cost, in rupees?",
+          options: ["900", "980", "1,020", "1,100"], answer: 1,
+          solution: "Let the first cost x. Then 1.15x + 0.90(2,000 − x) = 2,045.\n0.25x + 1,800 = 2,045, so x = **₹980**.\nCheck: 1,127 + 918 = 2,045.",
+        },
+        {
+          id: "qa-pld-069", type: "mcq", difficulty: "hard", log: LOG7,
+          stem: "Selling an article after successive discounts of 20% and 10% on its marked price gives a profit of 8%. What would the profit be if a single discount of 25% were given instead?",
+          options: ["10%", "12.5%", "13%", "15%"], answer: 1,
+          solution: "0.80 × 0.90 × MP = 0.72 MP = 1.08 CP, so MP = 1.5 CP.\nWith 25% off: 0.75 × 1.5 CP = 1.125 CP, a profit of **12.5%**.",
+        },
+        {
+          id: "qa-pld-070", type: "tita", difficulty: "hard", log: LOG7,
+          stem: "A shopkeeper buys 120 bulbs at ₹50 each. 20 turn out defective and are sold at half the cost price. By what percentage above cost must he price the other bulbs to make a 20% profit on the whole lot?",
+          answer: 34, unit: "%",
+          solution: "Total cost = 6,000, so he needs 7,200.\nDefective bulbs bring 20 × 25 = 500.\nThe other 100 must bring 6,700, or ₹67 each: **34%** above the cost of ₹50.",
         },
       ],
     },

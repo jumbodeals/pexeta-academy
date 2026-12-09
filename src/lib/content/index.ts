@@ -2,9 +2,10 @@
 import type { ChapterContent } from "./types";
 import { qaPercentages } from "./qa-percentages";
 import { qaProfitLossDiscount } from "./qa-profit-loss-discount";
+import { qaInterest } from "./qa-interest";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
