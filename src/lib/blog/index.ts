@@ -3,8 +3,9 @@ import type { BlogPost, BlogCategorySlug } from "./types";
 import { BLOG_CATEGORIES } from "./types";
 import { iimAhmedabadAdmissionProcess202729 } from "./iim-ahmedabad-admission-process-2027-29";
 import { iimBangaloreAdmissionProcess202729 } from "./iim-bangalore-admission-process-2027-29";
+import { iimCalcuttaAdmissionProcess202729 } from "./iim-calcutta-admission-process-2027-29";
 
-export const BLOG_POSTS: BlogPost[] = [iimAhmedabadAdmissionProcess202729, iimBangaloreAdmissionProcess202729];
+export const BLOG_POSTS: BlogPost[] = [iimAhmedabadAdmissionProcess202729, iimBangaloreAdmissionProcess202729, iimCalcuttaAdmissionProcess202729];
 
 export { BLOG_CATEGORIES };
 
