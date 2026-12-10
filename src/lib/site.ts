@@ -19,7 +19,7 @@ export const EDITOR = {
 };
 export const AUTHOR_URL = `/author/${EDITOR.slug}`;
 
-export const CONTACT_EMAIL = "hello@pexeta.academy";
+export const CONTACT_EMAIL = "bala@pexeta.in";
 
 export const DISCLAIMER_SHORT =
   "Pexeta Academy is an independent study website. It is not affiliated with, endorsed by or connected to the Indian Institutes of Management or any exam body. Exam dates and rules are taken from official notices and linked; always confirm on the official website before you act.";
