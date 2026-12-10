@@ -8,6 +8,7 @@ import Sources from "@/components/Sources";
 import { CONTENT, chapterUrl, getChapterInfo, getContent } from "@/lib/content";
 import { fmtDate } from "@/lib/cat";
 import { AUTHOR_URL, EDITOR, SITE_URL } from "@/lib/site";
+import { isNoteReviewed, NOINDEX } from "@/lib/content/reviewed";
 
 export const dynamicParams = false;
 
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { section, chapter } = await params;
   const note = getContent(section, chapter)?.note;
   if (!note) return {};
-  return { title: note.titleTag, description: note.metaDescription, alternates: { canonical: chapterUrl(section, chapter) } };
+  return { title: note.titleTag, description: note.metaDescription, alternates: { canonical: chapterUrl(section, chapter) }, ...(isNoteReviewed(section, chapter) ? {} : NOINDEX) };
 }
 
 export default async function ChapterNote({ params }: P) {

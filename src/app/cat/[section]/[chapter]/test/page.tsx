@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import SetList, { type SetCard } from "@/components/SetList";
 import { CONTENT, chapterUrl, getChapterInfo, getContent, setUrl } from "@/lib/content";
 import { NEXT_SET_AT, SET_PLAN } from "@/lib/content/types";
+import { anySetReviewed, NOINDEX } from "@/lib/content/reviewed";
 
 export const dynamicParams = false;
 
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title: `${info.chapter.name} practice for CAT: 7 graded sets with solutions`,
     description: `Free ${info.chapter.name.toLowerCase()} practice for CAT ${info.section.code}: 7 timed sets of 10 original questions, from easy to CAT level, with worked solutions.`,
     alternates: { canonical: `${chapterUrl(section, chapter)}/test` },
+    ...(anySetReviewed(section, chapter) ? {} : NOINDEX),
   };
 }
 

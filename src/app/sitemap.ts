@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { CAT_CHECKED } from "@/lib/cat";
 import { CONTENT, chapterUrl, setUrl } from "@/lib/content";
+import { anySetReviewed, isNoteReviewed, isSetReviewed } from "@/lib/content/reviewed";
 import { BLOG_CATEGORIES, BLOG_POSTS, blogCategoryUrl, blogUrl, postsIn } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -10,10 +11,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const chapters = CONTENT.flatMap((c) => {
     const u = `${SITE_URL}${chapterUrl(c.section, c.chapter)}`;
     const out: MetadataRoute.Sitemap = [];
-    if (c.note) out.push({ url: u, lastModified: c.note.dateModified });
-    if (c.sets?.length) {
+    // Only what has been marked OK in the review docs (lib/content/reviewed.ts).
+    if (c.note && isNoteReviewed(c.section, c.chapter)) out.push({ url: u, lastModified: c.note.dateModified });
+    if (c.sets?.length && anySetReviewed(c.section, c.chapter)) {
       out.push({ url: `${u}/test` });
-      for (const st of c.sets) out.push({ url: `${SITE_URL}${setUrl(c.section, c.chapter, st.n)}` });
+      for (const st of c.sets) if (isSetReviewed(c.section, c.chapter, st.n)) out.push({ url: `${SITE_URL}${setUrl(c.section, c.chapter, st.n)}` });
     }
     return out;
   });

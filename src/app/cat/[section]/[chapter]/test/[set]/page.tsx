@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import TestRunner, { type PublicQuestion } from "@/components/TestRunner";
 import { CONTENT, chapterUrl, getChapterInfo, getContent, getSet, setUrl } from "@/lib/content";
 import { NEXT_SET_AT, SET_PLAN } from "@/lib/content/types";
+import { isSetReviewed, NOINDEX } from "@/lib/content/reviewed";
 
 export const dynamicParams = false;
 
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title: `${info.chapter.name} for CAT: Set ${plan.n} (${plan.label})`,
     description: `Set ${plan.n} of 7 in ${info.chapter.name.toLowerCase()} for CAT ${info.section.code}: 10 original ${plan.label.toLowerCase()} questions, ${plan.minutes} minutes, CAT marking and worked solutions.`,
     alternates: { canonical: setUrl(section, chapter, plan.n) },
+    ...(isSetReviewed(section, chapter, plan.n) ? {} : NOINDEX),
   };
 }
 
