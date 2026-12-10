@@ -1,5 +1,5 @@
 // lib/site.ts: site-wide constants.
-export const SITE_URL = "https://pexeta.academy";
+export const SITE_URL = "https://www.pexeta.academy";
 export const SITE_NAME = "Pexeta Academy";
 export const SITE_TAGLINE = "Prepare with a plan.";
 
