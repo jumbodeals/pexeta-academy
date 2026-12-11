@@ -2,7 +2,7 @@
 // Rule: every date or rule shown here comes from an official notice or is credited to its source.
 import type { Source } from "./types";
 
-export const CAT_CHECKED = "2026-12-10"; // date the facts below were last checked
+export const CAT_CHECKED = "2026-12-11"; // date the facts below were last checked
 
 export const OFFICIAL_SITE = "https://iimcat.ac.in";
 
