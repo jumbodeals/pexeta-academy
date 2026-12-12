@@ -402,9 +402,9 @@ export const qaInterest: ChapterContent = {
       questions: [
         {
           id: "qa-int-051", type: "tita", difficulty: "hard", log: LOG12,
-          stem: "The difference between the compound interest and the simple interest on a sum for 3 years at 10% a year is ₹93. What is the sum, in rupees?",
-          answer: 3000,
-          solution: "For 3 years at 10%, CI is 33.1% of P and SI is 30% of P, so the difference is 3.1% of P.\n0.031P = 93, so P = **₹3,000**.",
+          stem: "The compound interest on a sum for 2 years at 10% a year exceeds the simple interest on half that sum, for the same period and rate, by ₹1,100. What is the sum, in rupees?",
+          answer: 10000,
+          solution: "CI on P for 2 years at 10% = 0.21P. SI on P/2 for 2 years at 10% = 0.1P.\n0.21P − 0.1P = 0.11P = 1,100, so P = **₹10,000**.",
         },
         {
           id: "qa-int-052", type: "mcq", difficulty: "hard", log: LOG12,
@@ -414,15 +414,15 @@ export const qaInterest: ChapterContent = {
         },
         {
           id: "qa-int-053", type: "tita", difficulty: "hard", log: LOG12,
-          stem: "A loan of ₹21,000 at 10% a year compound interest is repaid in two equal yearly instalments, the first at the end of year 1. What is each instalment, in rupees?",
-          answer: 12100,
-          solution: "The loan equals the present value of the two instalments x: x/1.1 + x/1.21 = 21,000.\nMultiply by 1.21: 1.1x + x = 25,410, so 2.1x = 25,410 and x = **₹12,100**.",
+          stem: "₹12,000 is borrowed at 10% a year simple interest. After 2 years the borrower pays ₹6,400. The balance is then charged 10% a year compound interest. How much is due 2 years after that payment, in rupees?",
+          answer: 9680,
+          solution: "After 2 years at simple interest: 12,000 + 2,400 = 14,400. After the payment: 14,400 − 6,400 = 8,000.\nTwo years at compound interest: 8,000 × 1.21 = **₹9,680**.",
         },
         {
           id: "qa-int-054", type: "mcq", difficulty: "hard", log: LOG12,
-          stem: "A sum doubles in 5 years at simple interest. In how many years will it become 4 times itself at the same rate?",
-          options: ["15 years", "10 years", "20 years", "12.5 years"], answer: 0,
-          solution: "Doubling in 5 years means the interest each year is P/5.\nTo become 4P the interest must total 3P, which takes 3 × 5 = **15 years**.\n10 years is the compound-interest answer; simple interest doesn't double the doubling.",
+          stem: "The simple interest on a sum for 6 years is 30% of the sum. In how many years will the interest be 1.5 times the sum, at the same rate?",
+          options: ["30 years", "25 years", "36 years", "20 years"], answer: 0,
+          solution: "30% in 6 years means 5% a year.\nInterest of 150% needs 150 ÷ 5 = **30 years**.",
         },
         {
           id: "qa-int-055", type: "tita", difficulty: "hard", log: LOG12,
@@ -432,9 +432,9 @@ export const qaInterest: ChapterContent = {
         },
         {
           id: "qa-int-056", type: "mcq", difficulty: "hard", log: LOG12,
-          stem: "A sum at compound interest becomes 1.44 times itself in 2 years. At the same rate of simple interest, in how many years will it double?",
-          options: ["5 years", "4 years", "6.25 years", "10 years"], answer: 0,
-          solution: "(1 + r)² = 1.44, so r = 20%.\nAt 20% simple interest a sum doubles when R × T = 100, so T = **5 years**.",
+          stem: "At what rate of compound interest, compounded yearly, will ₹6,250 become ₹7,290 in 2 years?",
+          options: ["8%", "8.32%", "7.5%", "9%"], answer: 0,
+          solution: "7,290 ÷ 6,250 = 1.1664 = 1.08², so the rate is **8%**.\n8.32% halves the total 16.64% rise, as if it were simple interest.",
         },
         {
           id: "qa-int-057", type: "tita", difficulty: "hard", log: LOG12,
@@ -444,9 +444,9 @@ export const qaInterest: ChapterContent = {
         },
         {
           id: "qa-int-058", type: "mcq", difficulty: "hard", log: LOG12,
-          stem: "On ₹20,000 at 20% a year for 1 year, how much more is the interest if it is compounded half-yearly instead of yearly?",
-          options: ["₹200", "₹400", "₹100", "₹210"], answer: 0,
-          solution: "Yearly: interest = ₹4,000.\nHalf-yearly at 10% for two periods: 20,000 × 1.21 = 24,200, so interest = ₹4,200.\nDifference = **₹200**.",
+          stem: "₹10,000 is invested at 10% a year compound interest. How much more interest is earned in the third year than in the first?",
+          options: ["₹210", "₹200", "₹331", "₹100"], answer: 0,
+          solution: "First year: 10% of 10,000 = 1,000. Third year: 10% of 10,000 × 1.1² = 10% of 12,100 = 1,210.\nDifference = **₹210**.",
         },
         {
           id: "qa-int-059", type: "tita", difficulty: "hard", log: LOG12,
@@ -473,9 +473,9 @@ export const qaInterest: ChapterContent = {
         },
         {
           id: "qa-int-062", type: "mcq", difficulty: "medium", log: LOG12,
-          stem: "On a certain sum for 2 years, the simple interest is ₹1,200 and the compound interest (compounded yearly) is ₹1,260, at the same rate. What is the sum?",
-          options: ["₹6,000", "₹12,000", "₹3,000", "₹6,300"], answer: 0,
-          solution: "One year's simple interest is 600. The extra ₹60 in CI is interest on that 600, so the rate is 60 ÷ 600 = 10%.\nP = 600 ÷ 0.10 = **₹6,000**.",
+          stem: "On a certain sum for 2 years, the simple interest is ₹1,600 and the compound interest (compounded yearly) is ₹1,680, at the same rate. What is the sum?",
+          options: ["₹8,000", "₹16,000", "₹4,000", "₹8,400"], answer: 0,
+          solution: "One year's simple interest is 800. The extra ₹80 in CI is interest on that 800, so the rate is 80 ÷ 800 = 10%.\nP = 800 ÷ 0.10 = **₹8,000**.",
         },
         {
           id: "qa-int-063", type: "tita", difficulty: "hard", log: LOG12,
@@ -485,9 +485,9 @@ export const qaInterest: ChapterContent = {
         },
         {
           id: "qa-int-064", type: "mcq", difficulty: "hard", log: LOG12,
-          stem: "The compound interest for the third year alone on a sum at 10% a year is ₹1,331. What is the sum?",
-          options: ["₹11,000", "₹10,000", "₹13,310", "₹12,100"], answer: 0,
-          solution: "At the start of year 3 the amount is P × 1.1² = 1.21P, and the third year's interest is 10% of that: 0.121P.\n0.121P = 1,331, so P = **₹11,000**.\n₹13,310 treats ₹1,331 as the first year's interest.",
+          stem: "A invests a sum at 10% a year compound interest and B invests the same sum at 10.5% a year simple interest, both for 2 years. Who earns more?",
+          options: ["They earn the same", "A, by ₹10 per ₹10,000", "B, by ₹10 per ₹10,000", "A, by ₹100 per ₹10,000"], answer: 0,
+          solution: "Per ₹10,000: A earns 10,000 × 0.21 = 2,100; B earns 10,000 × 0.105 × 2 = 2,100.\n**They earn the same**: over two years, 10% compounded equals 10.5% simple.",
         },
         {
           id: "qa-int-065", type: "tita", difficulty: "medium", log: LOG12,
@@ -509,9 +509,9 @@ export const qaInterest: ChapterContent = {
         },
         {
           id: "qa-int-068", type: "mcq", difficulty: "medium", log: LOG12,
-          stem: "For ₹10,000 over 3 years, which earns more: 10% a year compound interest or 11% a year simple interest, and by how much?",
-          options: ["Compound interest, by ₹10", "Simple interest, by ₹10", "They are equal", "Compound interest, by ₹31"], answer: 0,
-          solution: "CI: 10,000 × (1.331 − 1) = 3,310. SI: 10,000 × 0.11 × 3 = 3,300.\nCompound interest earns **₹10 more**.",
+          stem: "₹6,000 amounts to ₹7,200 in 4 years at simple interest. What would it amount to in 4 years if the rate were 2 percentage points higher?",
+          options: ["₹7,680", "₹7,440", "₹7,920", "₹7,500"], answer: 0,
+          solution: "Interest of 1,200 in 4 years on 6,000 means 5% a year. At 7%: 6,000 × 0.07 × 4 = 1,680.\nAmount = **₹7,680**.",
         },
         {
           id: "qa-int-069", type: "tita", difficulty: "hard", log: LOG12,
