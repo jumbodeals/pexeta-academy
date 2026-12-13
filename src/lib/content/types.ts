@@ -35,7 +35,7 @@ type QuestionBase = {
 };
 
 export type McqQuestion = QuestionBase & { type: "mcq"; options: string[]; answer: number }; // answer = option index
-export type TitaQuestion = QuestionBase & { type: "tita"; answer: number; unit?: string };    // typed numeric answer
+export type TitaQuestion = QuestionBase & { type: "tita"; answer: number; unit?: string; plain?: boolean }; // plain: show the answer without digit grouping (e.g. a sentence order like 3142)    // typed numeric answer
 export type Question = McqQuestion | TitaQuestion;
 
 export type SetLevel = "easy" | "medium" | "hard" | "cat";

@@ -6,7 +6,7 @@ import Inline from "./Inline";
 
 export type PublicQuestion =
   | { id: string; type: "mcq"; difficulty: string; stem: string; options: string[]; answer: number; solution: string }
-  | { id: string; type: "tita"; difficulty: string; stem: string; answer: number; unit?: string; solution: string };
+  | { id: string; type: "tita"; difficulty: string; stem: string; answer: number; unit?: string; plain?: boolean; solution: string };
 
 type Answer = number | string | undefined; // option index for MCQ, typed text for TITA
 
@@ -162,14 +162,14 @@ export default function TestRunner({ questions, minutes, title, storageKey, next
           const yours = answers[i] === undefined || (q.type === "tita" && parseNum(String(answers[i])) === undefined)
             ? "Not answered"
             : q.type === "mcq" ? q.options[answers[i] as number] : String(answers[i]);
-          const right = q.type === "mcq" ? q.options[q.answer] : `${q.answer.toLocaleString("en-IN")}${q.unit ? " " + q.unit : ""}`;
+          const right = q.type === "mcq" ? q.options[q.answer] : `${q.plain ? String(q.answer) : q.answer.toLocaleString("en-IN")}${q.unit ? " " + q.unit : ""}`;
           return (
             <div key={q.id} className="print-card rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line">
               <p className="flex items-center gap-2 text-sm font-semibold">
                 {c === true ? <CheckCircle2 size={18} className="text-emerald-600" /> : c === false ? <XCircle size={18} className="text-red-600" /> : <span className="h-[18px] w-[18px] rounded-full border-2 border-slate-300" />}
                 Question {i + 1} · {q.type === "mcq" ? "Multiple choice" : "Type in the answer"} · {q.difficulty}
               </p>
-              <p className="mt-3 leading-7"><Inline text={q.stem} /></p>
+              <p className="mt-3 whitespace-pre-line leading-7"><Inline text={q.stem} /></p>
               <p className="mt-3 text-sm"><span className="text-muted">Your answer:</span> <strong>{yours}</strong> · <span className="text-muted">Correct answer:</span> <strong>{right}</strong></p>
               <div className="mt-4 rounded-xl bg-paper p-4 text-[15px]">
                 <p className="text-sm font-bold uppercase text-brand">Solution</p>
@@ -192,7 +192,7 @@ export default function TestRunner({ questions, minutes, title, storageKey, next
       </div>
 
       <p className="mt-2 text-xs font-semibold uppercase text-muted">{q.type === "mcq" ? "Multiple choice · −1 if wrong" : "Type in the answer · no negative mark"}</p>
-      <p className="mt-3 text-[17px] leading-8"><Inline text={q.stem} /></p>
+      <p className="mt-3 whitespace-pre-line text-[17px] leading-8"><Inline text={q.stem} /></p>
 
       {q.type === "mcq" ? (
         <div className="mt-5 space-y-2.5">

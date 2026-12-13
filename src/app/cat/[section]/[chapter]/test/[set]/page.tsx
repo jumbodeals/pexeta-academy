@@ -39,7 +39,7 @@ export default async function SetPage({ params }: P) {
   const questions: PublicQuestion[] = s.questions.map((q) =>
     q.type === "mcq"
       ? { id: q.id, type: "mcq", difficulty: q.difficulty, stem: q.stem, options: q.options, answer: q.answer, solution: q.solution }
-      : { id: q.id, type: "tita", difficulty: q.difficulty, stem: q.stem, answer: q.answer, unit: q.unit, solution: q.solution },
+      : { id: q.id, type: "tita", difficulty: q.difficulty, stem: q.stem, answer: q.answer, unit: q.unit, plain: q.plain, solution: q.solution },
   );
   const nextPlan = SET_PLAN.find((p) => p.n === n + 1);
   const next = nextPlan ? { href: setUrl(section, chapter, nextPlan.n), label: `Set ${nextPlan.n} (${nextPlan.label})`, ready: !!getSet(section, chapter, nextPlan.n) } : undefined;
