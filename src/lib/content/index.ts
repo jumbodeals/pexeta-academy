@@ -4,9 +4,10 @@ import { qaPercentages } from "./qa-percentages";
 import { qaProfitLossDiscount } from "./qa-profit-loss-discount";
 import { qaInterest } from "./qa-interest";
 import { varcParaJumbles } from "./varc-para-jumbles";
+import { qaRatioProportion } from "./qa-ratio-proportion";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, varcParaJumbles];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, varcParaJumbles];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
