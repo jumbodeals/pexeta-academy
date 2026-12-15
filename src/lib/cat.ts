@@ -45,6 +45,10 @@ export const CAT_SOURCES: Record<string, Source> = {
     title: "CAT 2026 answer key released, response sheet out; objections 8 to 10 December (CareerIndia, 3 Dec 2026)",
     url: "https://www.careerindia.com/news/cat-2026-answer-key-released-response-sheet-out-at-iimcat-ac-in-069585.html",
   },
+  objectionsClosed: {
+    title: "CAT 2026 objection window closed on 10 December; scrutiny of objections began 11 December (CareerIndia, 11 Dec 2026)",
+    url: "https://www.careerindia.com/news/cat-2026-result-date-final-answer-key-scorecard-release-timeline-011-69983.html",
+  },
   answerKey2025: {
     title: "CAT 2025 answer key released on 4 December 2025 (PW)",
     url: "https://www.pw.live/mba/exams/cat-answer-key-2025",
@@ -75,7 +79,8 @@ export type Update = {
 
 /** Newest first. Add one row whenever the official site posts a notice. */
 export const CAT_2026_UPDATES: Update[] = [
-  { date: "2026-12-08", title: "Objection window for the answer key", detail: "Candidates can raise objections to the provisional answer key from 12 noon on 8 December 2026 until 11:55 p.m. on 10 December 2026, through their login on iimcat.ac.in. The final answer key and the result follow after objections are reviewed.", status: "next", source: "answerKey2026" },
+  { date: "2026-12-15", title: "Final answer key and result awaited", detail: "IIM Indore has not yet announced the date of the final answer key or the result. The CAT 2026 bulletin says the result is likely by the first week of January 2027. Check iimcat.ac.in for the official notice.", status: "next", source: "bulletin" },
+  { date: "2026-12-10", title: "Objection window closed", detail: "The window to raise objections to the provisional answer key ran from 12 noon on 8 December to 11:55 p.m. on 10 December 2026. Scrutiny of the objections began on 11 December.", status: "done", source: "objectionsClosed" },
   { date: "2026-12-03", title: "Provisional answer key and response sheets released", detail: "IIM Indore released the CAT 2026 provisional answer key and candidates' response sheets on 3 December 2026, inside each candidate's login on iimcat.ac.in.", status: "done", source: "answerKey2026" },
   { date: "2026-11-29", title: "CAT 2026 held", detail: "The test was held on Sunday, 29 November 2026, in three sessions.", status: "done", source: "bulletin" },
   { date: "2026-11-04", title: "Admit cards released", detail: "Admit cards could be downloaded from 4 November 2026 until 29 November 2026.", status: "done", source: "bulletin" },
