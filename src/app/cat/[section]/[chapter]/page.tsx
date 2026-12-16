@@ -67,7 +67,7 @@ export default async function ChapterNote({ params }: P) {
       <p className="text-lg">{note.intro}</p>
       <NoteBody blocks={note.body} />
       <TestCta />
-      <Sources items={note.sources} checked={fmtDate(note.dateModified)} />
+      {note.sources.length > 0 && <Sources items={note.sources} checked={fmtDate(note.dateModified)} />}
     </article>
   );
 }

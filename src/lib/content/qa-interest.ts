@@ -67,9 +67,7 @@ export const qaInterest: ChapterContent = {
         ],
       },
     ],
-    sources: [
-      { title: "NCERT textbooks (Class 8 Mathematics, chapter \"Comparing Quantities\")", url: "https://ncert.nic.in/textbook.php", note: "standard definitions and formulas for simple and compound interest, half-yearly compounding and depreciation" },
-    ],
+    sources: [],
   },
   sets: [
     {

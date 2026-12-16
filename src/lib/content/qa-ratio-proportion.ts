@@ -60,9 +60,7 @@ export const qaRatioProportion: ChapterContent = {
         ],
       },
     ],
-    sources: [
-      { title: "NCERT textbooks (Class 6 Mathematics, chapter \"Ratio and Proportion\"; Class 8, \"Direct and Inverse Proportions\")", url: "https://ncert.nic.in/textbook.php", note: "standard definitions of ratio, proportion and direct and inverse proportion" },
-    ],
+    sources: [],
   },
   sets: [
     {

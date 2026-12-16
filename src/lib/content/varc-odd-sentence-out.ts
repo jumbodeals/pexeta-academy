@@ -10,12 +10,12 @@ export const varcOddSentenceOut: ChapterContent = {
     title: "Odd sentence out for CAT: how to find the sentence that doesn't belong",
     titleTag: "Odd sentence out for CAT: method, traps and practice",
     metaDescription: "An original CAT note on odd sentence out questions: how CAT asks them, a four-step method (find the theme, link the pairs, test the suspect, read the four together), the common traps, worked examples and graded practice sets.",
-    intro: "In an odd sentence out question you get five jumbled sentences. Four of them make a paragraph; one does not. You type the number of the odd one. CAT asks these as type-in-the-answer questions, with no negative marking, and CAT 2025 had two in each slot. The odd sentence usually shares a word or a subject with the others, which is what makes it tricky. This note shows how to separate the paragraph from the distractor.",
+    intro: "In an odd sentence out question you get five jumbled sentences. Four of them make a paragraph; one does not. You type the number of the odd one. CAT asks these as type-in-the-answer questions, with no negative marking. The odd sentence usually shares a word or a subject with the others, which is what makes it tricky. This note shows how to separate the paragraph from the distractor.",
     datePublished: "2026-12-16",
     dateModified: "2026-12-16",
     body: [
       { kind: "h2", text: "How CAT asks it" },
-      { kind: "p", text: "You see five sentences labelled 1 to 5, in no particular order. Four of them form a coherent paragraph, and you type the label of the one that does not fit, for example 3. It is a type-in-the-answer (TITA) question, so there are no options to choose from and no marks lost for a wrong answer. Coaching analyses of CAT 2025 report two of these in each slot, alongside two paragraph jumbles." },
+      { kind: "p", text: "You see five sentences labelled 1 to 5, in no particular order. Four of them form a coherent paragraph, and you type the label of the one that does not fit, for example 3. It is a type-in-the-answer (TITA) question, so there are no options to choose from and no marks lost for a wrong answer." },
 
       { kind: "h2", text: "The four-step method" },
       { kind: "ol", items: [
@@ -55,11 +55,7 @@ export const varcOddSentenceOut: ChapterContent = {
         "Is the suspect only sharing a word, or does it really continue the idea?",
       ] },
     ],
-    sources: [
-      { title: "IMS: CAT 2025 Slot 2 analysis", url: "https://www.imsindia.com/cat-2025-slot-2-analysis/", note: "two odd sentence questions (TITA) and two paragraph jumbles in VARC" },
-      { title: "MBA Universe: CAT 2026 Verbal Ability PDF (CAT 2025 slot-wise pattern)", url: "https://drupal.mbauniverse.com/sites/default/files/2026-04/Download%20CAT%202026%20Verbal%20Ability%20PDF.pdf", note: "odd sentence questions asked as TITA, two per slot in CAT 2025" },
-      { title: "Careers360: CAT VARC five-year trend analysis", url: "https://www.careers360.com/mba/articles/cat-2026-varc-five-year-trend-analysis", note: "odd sentence out appeared in 2021, 2023, 2024 and 2025" },
-    ],
+    sources: [],
   },
   sets: [
     {

@@ -67,9 +67,7 @@ export const qaPercentages: ChapterContent = {
         ],
       },
     ],
-    sources: [
-      { title: "NCERT textbooks (Class 7 and Class 8 Mathematics, chapter \"Comparing Quantities\")", url: "https://ncert.nic.in/textbook.php", note: "standard definitions of percentage and percentage change" },
-    ],
+    sources: [],
   },
   sets: [
     {

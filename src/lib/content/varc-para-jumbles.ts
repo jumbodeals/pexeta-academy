@@ -15,7 +15,7 @@ export const varcParaJumbles: ChapterContent = {
     dateModified: "2026-12-13",
     body: [
       { kind: "h2", text: "How CAT asks it" },
-      { kind: "p", text: "You see four (sometimes five) sentences labelled 1 to 4 (or 1 to 5) and type the correct sequence, for example 3142. It is a type-in-the-answer (TITA) question: no options, and no marks lost for a wrong answer, so always attempt it. Recent papers have had two or three of these in the VARC section." },
+      { kind: "p", text: "You see four (sometimes five) sentences labelled 1 to 4 (or 1 to 5) and type the correct sequence, for example 3142. It is a type-in-the-answer (TITA) question: no options, and no marks lost for a wrong answer, so always attempt it." },
 
       { kind: "h2", text: "The four-step method" },
       { kind: "ol", items: [
@@ -63,10 +63,7 @@ export const varcParaJumbles: ChapterContent = {
         "Does the last sentence conclude or sum up?",
       ] },
     ],
-    sources: [
-      { title: "MBA Universe: CAT 2026 Verbal Ability PDF (CAT 2025 slot-wise pattern)", url: "https://drupal.mbauniverse.com/sites/default/files/2026-04/Download%20CAT%202026%20Verbal%20Ability%20PDF.pdf", note: "jumbled paragraphs asked as TITA questions, two per slot in CAT 2025" },
-      { title: "Careers360: How to attempt the CAT VARC section", url: "https://bschool.careers360.com/articles/how-to-attempt-cat-2026-varc-section-strategy-tips", note: "para jumbles in TITA format, no negative marking for TITA questions" },
-    ],
+    sources: [],
   },
   sets: [
     {

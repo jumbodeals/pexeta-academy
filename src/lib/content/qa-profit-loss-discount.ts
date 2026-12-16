@@ -75,9 +75,7 @@ export const qaProfitLossDiscount: ChapterContent = {
         ],
       },
     ],
-    sources: [
-      { title: "NCERT textbooks (Class 7 and Class 8 Mathematics, chapter \"Comparing Quantities\")", url: "https://ncert.nic.in/textbook.php", note: "standard definitions of cost price, selling price, profit, loss and discount" },
-    ],
+    sources: [],
   },
   sets: [
     {
