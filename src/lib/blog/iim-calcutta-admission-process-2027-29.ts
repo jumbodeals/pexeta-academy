@@ -41,7 +41,7 @@ export const iimCalcuttaAdmissionProcess202729: BlogPost = {
       ["ST", "55", "55", "55", "65"],
       ["PwD", "45", "45", "45", "55"],
     ] },
-    { kind: "tip", text: "These are minimums to be considered. The scores that actually earn an interview call depend on how many candidates in each category IIMC calls, and are usually higher." },
+    { kind: "tip", text: "These are minimums to be considered. The scores that actually earn an interview call depend on how many candidates in each category IIMC calls,, and can be higher." },
 
     { kind: "h2", text: "Stage 2: the 85-point shortlist for PI and WAT" },
     { kind: "table", headers: ["Component", "Points"], rows: [
@@ -102,20 +102,15 @@ export const iimCalcuttaAdmissionProcess202729: BlogPost = {
     { kind: "p", text: "See our [IIM Bangalore](/blog/iim-bangalore-admission-process-2027-29) and [IIM Ahmedabad](/blog/iim-ahmedabad-admission-process-2027-29) admission posts for those processes in full." },
   ],
   faq: [
-    { q: "What CAT percentile do I need for IIM Calcutta?", a: "At least 85 overall for the open category, with 80 in VARC, 80 in DILR and 75 in QA, and a non-negative raw score in each section. These are minimums; interview calls usually need more." },
+    { q: "What CAT percentile do I need for IIM Calcutta?", a: "At least 85 overall for the open category, with 80 in VARC, 80 in DILR and 75 in QA, and a non-negative raw score in each section. These are minimums; interview calls go by the 85-point shortlist score." },
     { q: "How much does CAT count at IIM Calcutta?", a: "56 of 85 points in the shortlist score, using your overall scaled score, and 30 of 100 in the final score." },
     { q: "Does work experience help in IIMC shortlisting?", a: "Not at the shortlist stage. It carries up to 8 of 100 points in the final score, counted up to 31 January 2027." },
     { q: "What is the interview's weight at IIM Calcutta?", a: "48 of 100 points in the final score, the largest single component." },
     { q: "Do non-engineers get extra points at IIMC?", a: "Yes, through academic diversity: 4 points for a non-engineering bachelor's and up to 6 for CA, ICWA, CS or FIAI holders with a bachelor's. Engineers get 0." },
   ],
   sources: [
-    { title: "IIM Calcutta: Admission procedure for domestic candidates (MBA)", url: "https://iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates", note: "Official policy page: Class 10 and 12 points slabs, percentile table" },
-    { title: "InsideIIM: IIM Calcutta MBA selection criteria 2027-29", url: "https://insideiim.com/iim-calcutta-mba-selection-criteria-2027-29-cat-cutoffs-pi-wat", note: "Cut-offs, 85-point shortlist, final weights, academic diversity, work-experience rules" },
-    { title: "PW: IIM Calcutta MBA admission policy 2027-29 released", url: "https://www.pw.live/news/iim-calcutta-mba-admission-policy-2027-29-released", note: "Category-wise CAT 2026 cut-offs" },
-    { title: "Shiksha: IIM Calcutta releases MBA admission policy for 2027-29 batch", url: "https://www.shiksha.com/news/mba-iim-calcutta-releases-mba-admission-policy-for-2027-29-batch-blogId-243983", note: "Final weights: PI 48, CAT 30, WAT 8, work experience 8, diversity 6" },
-    { title: "Careers360: IIM Calcutta MBA admission 2027-29 (9 October 2026)", url: "https://news.careers360.com/iim-calcutta-mba-admission-2027-pi-cat-score-weightage-selection-criteria-reservation-nirf", note: "PI 48%, CAT 30%; reservation policy" },
-    { title: "Talkdrill: IIM selection criteria 2027-29", url: "https://www.talkdrill.com/blog/exams/mba-interview/selection-criteria-and-weightage/", note: "Shortlist composite: CAT 56, Class 10 up to 10, Class 12 up to 15, gender 4" },
+    { title: "IIM Calcutta: Admission procedure for domestic candidates, MBA 2027-29", url: "https://iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates", note: "Eligibility, CAT 2026 minimums, 85-point shortlist, Class 10/12 slabs, final weights, academic diversity, work-experience rules, merit lists, no deferment" },
   ],
   verifyNote:
-    "Read 10 Dec 2026. 2027-29 policy read via InsideIIM, PW, Shiksha, Careers360, Talkdrill; official IIMC domestic page (search extract still headed 2026-28) shows the same Class 10/12 slabs and Open 80/80/75/85. Work-ex month schedule not found in sources; stated only cap 8 and cut-off date 31 Jan 2027 (InsideIIM). Academic diversity table abbreviated from InsideIIM list (dual/integrated variants omitted). Comparison: IIMB/IIMA figures from our 9 Dec posts.",
+    "16 Dec 2026: every figure checked against the official IIMC domestic admission procedure page (MBA 2027-29); non-official sources removed.",
 };

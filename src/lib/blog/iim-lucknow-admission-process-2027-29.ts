@@ -79,16 +79,15 @@ export const iimLucknowAdmissionProcess202729: BlogPost = {
     { kind: "p", text: "Read the full processes: [IIM Ahmedabad](/blog/iim-ahmedabad-admission-process-2027-29), [IIM Bangalore](/blog/iim-bangalore-admission-process-2027-29) and [IIM Calcutta](/blog/iim-calcutta-admission-process-2027-29)." },
   ],
   faq: [
-    { q: "What CAT percentile do I need for IIM Lucknow?", a: "For the MBA, a General-category candidate needs at least 90 overall and 85 in each of VARC, DILR and QA. These are minimums; interview calls usually need more." },
+    { q: "What CAT percentile do I need for IIM Lucknow?", a: "For the MBA, a General-category candidate needs at least 90 overall and 85 in each of VARC, DILR and QA. These are minimums; the WAT-PI shortlist is decided by the composite score." },
     { q: "How much does CAT count at IIM Lucknow?", a: "60 of 100 points in the shortlist composite score and 30 of 100 in the final score." },
     { q: "Does IIM Lucknow consider Class 10 marks?", a: "No. Class 12 and graduation marks count, 10 points each at the shortlist and 5 each in the final score." },
     { q: "Is there a minimum interview score at IIM Lucknow?", a: "Yes. You need at least 12 of the 40 interview marks; below that you are excluded from the final merit list." },
     { q: "How is work experience counted for IIML 2027-29?", a: "Only full-time experience after graduation, as of 31 July 2026, and only if it is more than six months." },
   ],
   sources: [
-    { title: "Shiksha: IIM Lucknow releases MBA admission policy 2027-29 (7 December 2026)", url: "https://www.shiksha.com/news/mba-iim-lucknow-releases-mba-admission-policy-2027-29-90-percentile-for-wat-pi-shortlist-blogId-248520", note: "Category and sectional minimums, shortlist and final weights, PI cut-off, work-experience rules" },
-    { title: "MSN: IIM Lucknow admission criteria 2027-29", url: "https://www.msn.com/en-in/news/other/iim-lucknow-admission-criteria-2027-29-cat-cutoff-selection-process-dates/ar-AA2j2pzc", note: "Programmes; 90 percentile for MBA and 85 for MBA-ABM and MBA-SM" },
+    { title: "IIM Lucknow: Admission Policy, Batch 2027-2029 (PDF)", url: "https://iiml.ac.in/sites/default/files/upload/news/573921088IIML%20Admission%20Policy%20Batch%202027-2029.pdf", note: "Programmes, category and sectional minimums, shortlist and final weights, PI cut-off, work-experience rules" },
   ],
   verifyNote:
-    "Read 11 Dec 2026. Official IIML policy PDF not fetched; figures from Shiksha's 7 Dec 2026 report of the 2027-29 policy, cross-checked with MSN (90/85 overall). Older-cycle sources (CollegeDekho, Coachify) show a Class 10 weight of 5 in some versions; Shiksha's 2027-29 table has no Class 10 component - used Shiksha. Eligibility (degree %) not stated: not found in 2027-29 sources read. Comparison: IIMA/IIMB/IIMC figures from our earlier posts; IIMA sectional and Class 10 treatment pointed to that post rather than restated.",
+    "16 Dec 2026: figures checked against the official IIML Admission Policy Batch 2027-2029 PDF; non-official sources removed.",
 };

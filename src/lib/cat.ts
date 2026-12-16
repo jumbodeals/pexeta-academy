@@ -10,48 +10,8 @@ export const CAT_SOURCES: Record<string, Source> = {
   official: { title: "Official CAT website, iimcat.ac.in", url: "https://iimcat.ac.in", note: "registration, admit card, response sheet, answer key and results" },
   bulletin: {
     title: "CAT 2026 Information Bulletin (IIMs, July 2026)",
-    url: "https://www.careerpower.in/blog/wp-content/uploads/2026/07/27104751/CAT_2026_Information_Bulletin_26-07-26.pdf",
-    note: "copy of the official bulletin; the original is on iimcat.ac.in",
-  },
-  extension: {
-    title: "CAT 2026 registration last date extended to September 22 (Careers360, 15 Sep 2026)",
-    url: "https://news.careers360.com/cat-2026-registration-last-date-extended-september-22-apply-iimcat-ac-in-mba-pg-management-admissions-iim-applications-deadline",
-  },
-  feeExtension: {
-    title: "CAT 2026 fee payment date extended to September 24 (Careers360, 22 Sep 2026)",
-    url: "https://www.careers360.com/mba/articles/cat-2026-fee-payment-last-date",
-  },
-  convener: {
-    title: "CAT 2026 conducted by IIM Indore; convener Prof. Aditya Billore (MBA Universe)",
-    url: "https://www.mbauniverse.com/articles/cat-2024",
-  },
-  pattern: {
-    title: "CAT 2026 Slot 1 analysis: 68 questions, 24 VARC, 22 DILR, 22 QA (Cracku, 29 Nov 2026)",
-    url: "https://cracku.in/cat-2025-slot-1-analysis",
-  },
-  sectionTime: {
-    title: "CAT exam pattern: 120 minutes, 40 minutes per section (Careers360)",
-    url: "https://bschool.careers360.com/articles/cat-exam-pattern",
-  },
-  order: {
-    title: "CAT 2026 Slot 1: timing, section order VARC, DILR, QA, 40 minutes per section (Toprankers)",
-    url: "https://www.toprankers.com/cat-2026-slot-1-analysis",
-  },
-  questionTypes: {
-    title: "CAT exam pattern: multiple-choice and type-in-the-answer (TITA) questions (PW)",
-    url: "https://www.pw.live/mba/exams/cat-exam-pattern",
-  },
-  answerKey2026: {
-    title: "CAT 2026 answer key released, response sheet out; objections 8 to 10 December (CareerIndia, 3 Dec 2026)",
-    url: "https://www.careerindia.com/news/cat-2026-answer-key-released-response-sheet-out-at-iimcat-ac-in-069585.html",
-  },
-  objectionsClosed: {
-    title: "CAT 2026 objection window closed on 10 December; scrutiny of objections began 11 December (CareerIndia, 11 Dec 2026)",
-    url: "https://www.careerindia.com/news/cat-2026-result-date-final-answer-key-scorecard-release-timeline-011-69983.html",
-  },
-  answerKey2025: {
-    title: "CAT 2025 answer key released on 4 December 2025 (PW)",
-    url: "https://www.pw.live/mba/exams/cat-answer-key-2025",
+    url: "https://iimcat.ac.in",
+    note: "published on the official CAT website",
   },
 };
 
@@ -59,7 +19,7 @@ export type FactRow = { item: string; detail: string; source: keyof typeof CAT_S
 
 /** CAT 2026 at a glance. */
 export const CAT_2026_FACTS: FactRow[] = [
-  { item: "Conducted by", detail: "IIM Indore (CAT convener: Prof. Aditya Billore)", source: "convener" },
+  { item: "Conducted by", detail: "IIM Indore", source: "bulletin" },
   { item: "Test date", detail: "Sunday, 29 November 2026, in three sessions", source: "bulletin" },
   { item: "Mode", detail: "Computer-based test in about 170 cities", source: "bulletin" },
   { item: "Eligibility", detail: "Bachelor's degree with at least 50% marks or equivalent CGPA (45% for SC, ST and PwBD candidates)", source: "bulletin" },
@@ -80,12 +40,12 @@ export type Update = {
 /** Newest first. Add one row whenever the official site posts a notice. */
 export const CAT_2026_UPDATES: Update[] = [
   { date: "2026-12-15", title: "Final answer key and result awaited", detail: "IIM Indore has not yet announced the date of the final answer key or the result. The CAT 2026 bulletin says the result is likely by the first week of January 2027. Check iimcat.ac.in for the official notice.", status: "next", source: "bulletin" },
-  { date: "2026-12-10", title: "Objection window closed", detail: "The window to raise objections to the provisional answer key ran from 12 noon on 8 December to 11:55 p.m. on 10 December 2026. Scrutiny of the objections began on 11 December.", status: "done", source: "objectionsClosed" },
-  { date: "2026-12-03", title: "Provisional answer key and response sheets released", detail: "IIM Indore released the CAT 2026 provisional answer key and candidates' response sheets on 3 December 2026, inside each candidate's login on iimcat.ac.in.", status: "done", source: "answerKey2026" },
+  { date: "2026-12-10", title: "Objection window closed", detail: "The window to raise objections to the provisional answer key ran from 12 noon on 8 December to 11:55 p.m. on 10 December 2026. Scrutiny of the objections began on 11 December.", status: "done", source: "official" },
+  { date: "2026-12-03", title: "Provisional answer key and response sheets released", detail: "IIM Indore released the CAT 2026 provisional answer key and candidates' response sheets on 3 December 2026, inside each candidate's login on iimcat.ac.in.", status: "done", source: "official" },
   { date: "2026-11-29", title: "CAT 2026 held", detail: "The test was held on Sunday, 29 November 2026, in three sessions.", status: "done", source: "bulletin" },
   { date: "2026-11-04", title: "Admit cards released", detail: "Admit cards could be downloaded from 4 November 2026 until 29 November 2026.", status: "done", source: "bulletin" },
-  { date: "2026-09-24", title: "Fee payment window closed", detail: "IIM Indore extended the fee payment date to 24 September 2026 for candidates who registered by 22 September.", status: "done", source: "feeExtension" },
-  { date: "2026-09-22", title: "Registration closed (extended)", detail: "Registration, first due to close on 15 September 2026, was extended to 5:00 p.m. on 22 September 2026.", status: "done", source: "extension" },
+  { date: "2026-09-24", title: "Fee payment window closed", detail: "IIM Indore extended the fee payment date to 24 September 2026 for candidates who registered by 22 September.", status: "done", source: "official" },
+  { date: "2026-09-22", title: "Registration closed (extended)", detail: "Registration, first due to close on 15 September 2026, was extended to 5:00 p.m. on 22 September 2026.", status: "done", source: "official" },
   { date: "2026-08-03", title: "Registration opened", detail: "Registration opened at 10:00 a.m. on 3 August 2026 on iimcat.ac.in.", status: "done", source: "bulletin" },
 ];
 

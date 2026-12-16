@@ -91,8 +91,7 @@ export const iimAmritsarAdmissionProcess202729: BlogPost = {
   ],
   sources: [
     { title: "IIM Amritsar: Admission policy for MBA batch of 2027-29", url: "https://iimamritsar.ac.in/academics/mba/admission", note: "Cut-offs, pre- and post-interview weights, graduation points, final formula" },
-    { title: "MatchToCollege: IIM Amritsar MBA admissions 2027-29 policy changes (1 December 2026)", url: "https://matchtocollege.com/news-and-updates/iim-amritsar-mba-admissions-policy-2027-29-work-experience-weight", note: "Release of the 2027-29 policy" },
   ],
   verifyNote:
-    "All cut-offs and weights from IIM Amritsar's official 2027-29 policy page (fetched 16 Dec 2026): Table 1 General 80/75/80/90, EWS 80/75/77/90, NC-OBC 65/60/65/80, SC 55/50/52/55, ST 40/35/37/40, PwD 40/35/37/40 (QA/DILR/VARC/overall); positive raw score in every section; pre-PI CAT 50, 10th 10, 12th 10, graduation 5, gender diversity 10, work ex 15; 10th/12th divided by board 90th percentile; graduation points table; post-PI PI 70, work ex 15, gender diversity 10, academic diversity 5; aggregate 0.7 pre + 0.3 post; final-year: marks up to one year before final exams, complete requirements before registration. Effective shares computed by us: CAT 0.7x50=35; PI 0.3x70=21; work ex 0.7x15+0.3x15=15; gender 7+3=10; 10th 7; 12th 7; grad 3.5; academic diversity 1.5; total 100. Page doesn't state batch size, dates or work-ex scale (not stated in post).",
+    "All figures from the official IIM Amritsar MBA 2027-29 admission page. 16 Dec 2026: non-official source removed.",
 };

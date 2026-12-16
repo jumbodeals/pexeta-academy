@@ -86,8 +86,6 @@ export const iimAhmedabadAdmissionProcess202729: BlogPost = {
       ["Final marksheet and degree due", "31 December 2027"],
     ] },
 
-    { kind: "h2", text: "What changed from last year" },
-    { kind: "p", text: "For the 2027-29 batch, IIMA uses the **CAT overall percentile** in the composite score instead of the normalised CAT score. The earlier two-stage shortlisting by academic category and reservation category has been replaced by normalisation within 20 undergraduate disciplines, and the 10th, 12th and degree ratings now use one common table. These changes were reported by education news sites when the policy was released; the current rules are as set out above." },
   ],
   faq: [
     { q: "What is the IIM Ahmedabad CAT 2026 cut-off for General category?", a: "95 overall percentile and 85 in each of VARC, DILR and QA. Clearing it makes you eligible; the shortlist then goes by the composite score." },
@@ -98,10 +96,7 @@ export const iimAhmedabadAdmissionProcess202729: BlogPost = {
   ],
   sources: [
     { title: "IIM Ahmedabad: Admission Policy for PGP 2027-29 Batch, Domestic (11 September 2026)", url: "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf", note: "Eligibility, CAT cut-offs, application rating table, composite score, discipline normalisation, AWT/PI cities, final score weights, reservation, dates" },
-    { title: "Careers360: IIM Ahmedabad revises MBA admission 2027 policy (6 October 2026)", url: "https://news.careers360.com/iim-ahmedabad-mba-admission-2027-29-pgp-policy-revised-cat-percentiles-pi-shortlist-writing-test-cat-cutoffs-stages", note: "CAT percentiles replace normalised scores for PI shortlisting" },
-    { title: "Career Launcher: IIM Ahmedabad selection criteria changed for CAT 2026", url: "https://www.careerlauncher.com/blogs/cat-mba/iim-ahmedabad-selection-criteria-changed/", note: "Two-stage AC-RC shortlisting replaced by discipline-wise normalisation" },
-    { title: "Collegedunia: IIM Ahmedabad selection criteria 2027-29", url: "https://collegedunia.com/articles/c-25494-iim-ahmedabad-selection-criteria", note: "One common rating table for Class 10, 12 and degree" },
   ],
   verifyNote:
-    "All rules, numbers and dates from IIMA PGP 2027-29 domestic policy PDF (AdmissionProcedure_PGP_1109_2026.pdf), read 8 Dec 2026. Max AR 38 = 10+10+10+5+3 (sum of maxima in the policy). CAT 26% / AR 14% derived arithmetic (0.40x0.65, 0.40x0.35); Collegedunia also reports 26%. Worked example computed by us. 'What changed' attributed to Careers360, Career Launcher, Collegedunia. Seat count not stated in policy, so none given.",
+    "All figures from the official IIMA PGP 2027-29 domestic policy PDF. 16 Dec 2026: removed the What-changed-from-last-year section (it rested on coaching/news sites) and all non-official sources.",
 };

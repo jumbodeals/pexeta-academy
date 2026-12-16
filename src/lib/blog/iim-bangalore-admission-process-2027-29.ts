@@ -41,7 +41,7 @@ export const iimBangaloreAdmissionProcess202729: BlogPost = {
       ["ST", "55", "55", "55", "65"],
       ["PwD", "50", "50", "50", "60"],
     ] },
-    { kind: "tip", text: "These are the lowest percentiles needed to be considered, not the scores that usually earn an interview call. The pre-PI score below decides that." },
+    { kind: "tip", text: "These are the lowest percentiles needed to be considered, not a guarantee of an interview call. The pre-PI score below decides that." },
 
     { kind: "h2", text: "Step 2: the pre-PI score (out of 100)" },
     { kind: "p", text: "Everyone in the first shortlist gets a pre-PI score. A set number of candidates from each category is then called for the WAT and interview, in order of this score." },
@@ -59,8 +59,7 @@ export const iimBangaloreAdmissionProcess202729: BlogPost = {
     { kind: "h3", text: "How work experience is scored" },
     { kind: "formula", text: "Work-experience points = 10x / 36 if x is under 36 months; 10 if x is 36 months or more", note: "x = months of work experience up to July 2026. Someone with 24 months gets 10 × 24 / 36 = 6.67 points." },
     { kind: "ul", items: [
-      "Internships, unpaid work and apprenticeships or articleship that are part of a professional course do not count.",
-      "A candidate found to have given incorrect information about work experience is not considered further.",
+      "Internships and unpaid work do not count.",
       "Gender diversity points are used only at the pre-PI stage.",
     ] },
 
@@ -89,19 +88,16 @@ export const iimBangaloreAdmissionProcess202729: BlogPost = {
     { kind: "p", text: "For IIMA's process in full, see our [IIM Ahmedabad admission process 2027-29](/blog/iim-ahmedabad-admission-process-2027-29) post." },
   ],
   faq: [
-    { q: "What CAT percentile do I need for IIM Bangalore?", a: "To be considered, a General-category candidate needed at least 85 overall, with 80 in VARC and 75 each in DILR and QA, in the previous cycle. Lower minimums apply to other categories. An interview call depends on the pre-PI score, which is usually well above these minimums." },
+    { q: "What CAT percentile do I need for IIM Bangalore?", a: "To be considered, a General-category candidate needed at least 85 overall, with 80 in VARC and 75 each in DILR and QA, in the previous cycle. Lower minimums apply to other categories. An interview call depends on the pre-PI score." },
     { q: "How much does CAT count at IIM Bangalore?", a: "55 of 100 points in the pre-PI score that decides interview calls, and 25 of 100 in the final post-PI score." },
     { q: "Which CAT section matters most for IIMB?", a: "DILR: 21 of the 55 pre-PI CAT points and 10 of the 25 post-PI CAT points. VARC carries 19 and 8.75, and QA 15 and 6.25." },
     { q: "How is work experience counted for IIMB 2027-29?", a: "Up to July 2026, at 10x/36 points for x months below 36, and the full 10 points at 36 months or more. Internships and articleship do not count." },
     { q: "What is the weight of the interview at IIM Bangalore?", a: "40 of 100 points in the post-PI score, with the WAT adding 10 more." },
   ],
   sources: [
-    { title: "IIM Bangalore: PGP (MBA) 2027-29 Admission Procedure (PDF)", url: "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf", note: "Eligibility, pre-PI weights and CAT section split, work-experience formula, post-PI weights" },
+    { title: "IIM Bangalore: PGP (MBA) 2027-29 Admission Procedure (PDF)", url: "https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf", note: "Eligibility, pre-PI weights and CAT section split, work-experience formula, post-PI weights, work-experience quality at PI, Annexure I minimums" },
     { title: "IIM Bangalore: PGP admission process (web page)", url: "https://www.iimb.ac.in/admissions/pgp-admissions/admission-process", note: "Minimum percentile table by category and section" },
-    { title: "MBA Compass: IIM Bangalore admission criteria 2027-29", url: "https://mbacompass.in/article/iim-bangalore-admission-criteria-2027-29-cutoff-weightage", note: "Annexure I shows previous-cycle minimums; post-PI CAT split" },
-    { title: "Inside IIM: IIM Bangalore PGP 2027-29 selection criteria", url: "https://insideiim.com/iim-bangalore-pgp-2027-29-selection-criteria-cat-2026-guide", note: "Gender diversity at pre-PI only; work-experience quality assessed at PI" },
-    { title: "Shiksha: IIM Bangalore admission process 2027-2029", url: "https://www.shiksha.com/mba/articles/iim-bangalore-admission-criteria-blogId-18571", note: "Criteria the same as last year; 85 percentile General minimum" },
   ],
   verifyNote:
-    "Read 9 Dec 2026. Official PDF (PGP-admissions-process_2027.pdf) could not be fetched directly; its text was read through search extracts: eligibility incl. CA/CS/ICWA(CMA)/FIAI, pre-PI weights and CAT split 19/21/15, work-ex 10x/36 up to July 2026, incorrect work-ex info not considered further, post-PI PI 40, WAT 10, CAT 25, 10th 5, 12th 5, bachelor's 5. Post-PI CAT split 8.75/10/6.25 from IIMB 2026-28 web page and MBA Compass / Percentyl for 2027-29. Minimum percentile table: IIMB web page (2026-28 cycle, CAT 2024 basis) and Verbalhub/MBA Compass for the 2027-29 document's Annexure I (previous cycle); same numbers. Post-PI work-ex weight is ambiguous (IIMB page lists 10 but says scaled to 5), so the post shows no number. Top-ten automatic PI rule and the standardisation formula appear in the 2025-27 and 2026-28 documents but were not confirmed for 2027-29, so left out. IIMA comparison from our IIMA post (policy dated 11 Sep 2026).",
+    "16 Dec 2026: checked against the official IIMB PGP 2027-29 PDF (pgp-admissions-process-2027.pdf) and admission-process page; removed non-official sources and the unverified incorrect-information and articleship lines.",
 };

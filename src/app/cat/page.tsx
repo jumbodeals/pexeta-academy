@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function CatHub() {
-  const used = ["bulletin", "convener", "pattern", "sectionTime", "order", "questionTypes", "official"] as const;
+  const used = ["bulletin", "official"] as const;
   return (
     <article className="prose-academy mx-auto my-6 max-w-3xl rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:p-8">
       <p className="text-sm font-semibold text-brand">CAT</p>
@@ -34,28 +34,22 @@ export default function CatHub() {
 
       <h2 id="pattern">How the paper is built</h2>
       <p>
-        The information bulletin does not set out the section names or question counts. Published analyses of the CAT 2026 sessions
-        report three sections, each with its own time limit, taken in a fixed order:
+        CAT 2026 had three sections: Verbal Ability and Reading Comprehension (VARC), Data Interpretation and Logical Reasoning (DILR)
+        and Quantitative Ability (QA). Our topic map breaks each section into chapters:
       </p>
       <div className="overflow-x-auto">
         <table>
-          <thead><tr><th>Section</th><th>Questions</th><th>Time</th><th>Chapters in our map</th></tr></thead>
+          <thead><tr><th>Section</th><th>Chapters in our map</th></tr></thead>
           <tbody>
             {SECTIONS.map((s) => (
               <tr key={s.slug}>
                 <td><Link href={`/cat/topic-map#${s.slug}`}>{s.code}: {s.name}</Link></td>
-                <td>{s.questions}</td>
-                <td>{s.minutes} minutes</td>
                 <td>{chapterCount(s)}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p>
-        That makes 68 questions in 120 minutes. Questions are either multiple choice or &ldquo;type in the answer&rdquo;, where you key in a number or
-        sequence. You cannot move back to a section once its 40 minutes end.
-      </p>
 
       <h2 id="prepare">How to use this site</h2>
       <ol>

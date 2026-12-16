@@ -34,7 +34,7 @@ export default function TopicMap() {
       {SECTIONS.map((s) => (
         <section key={s.slug}>
           <h2 id={s.slug} className="scroll-mt-6">{s.code}: {s.name}</h2>
-          <p>{s.blurb} <span className="text-muted">{s.questions} questions in {s.minutes} minutes, as reported in CAT 2026 paper analyses.</span></p>
+          <p>{s.blurb}</p>
           {s.groups.map((g) => (
             <div key={g.name}>
               <h3>{g.name}</h3>
@@ -71,13 +71,13 @@ export default function TopicMap() {
 
       <h2 id="how-to-use">How to use the map</h2>
       <ul>
-        <li>Start with the chapters you find hardest in each section rather than finishing one section first; all three are timed separately.</li>
+        <li>Start with the chapters you find hardest in each section rather than finishing one section first; give each section regular practice.</li>
         <li>In DILR, practise choosing sets as well as solving them, since each set carries several questions.</li>
         <li>Come back to this page as notes and tests are added; each chapter will link to them.</li>
       </ul>
       <p>For dates and official notices, see <Link href="/cat/updates">CAT 2026 updates</Link>.</p>
 
-      <Sources items={[CAT_SOURCES.bulletin, CAT_SOURCES.pattern, CAT_SOURCES.sectionTime]} checked={fmtDate(CAT_CHECKED)} />
+      <Sources items={[CAT_SOURCES.bulletin, CAT_SOURCES.official]} checked={fmtDate(CAT_CHECKED)} />
     </article>
   );
 }

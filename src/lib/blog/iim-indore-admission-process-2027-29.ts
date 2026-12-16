@@ -20,7 +20,7 @@ export const iimIndoreAdmissionProcess202729: BlogPost = {
     "iim indore final selection weightage",
   ],
   intro:
-    "IIM Indore, the institute that conducted CAT 2026, has published its admission policy for the two-year Post Graduate Programme (PGP) 2027-29. Selection runs in three stages: minimum CAT percentiles, a composite score for the Personal Interview (PI) shortlist, and a final composite score. The minimum percentiles are the same as last year.",
+    "IIM Indore, the institute that conducted CAT 2026, has published its admission policy for the two-year Post Graduate Programme (PGP) 2027-29. Selection runs in three stages: minimum CAT percentiles, a composite score for the Personal Interview (PI) shortlist, and a final composite score.",
   body: [
     { kind: "h2", text: "Who can apply" },
     { kind: "p", text: "You need a bachelor's degree with at least **50% marks** or equivalent CGPA (**45%** for SC, ST and PwD candidates). Final-year students can apply provisionally, and CA, CS, ICWA (CMA) and FIAI holders can apply if they meet the marks criteria. You must have chosen IIM Indore in your CAT 2026 application." },
@@ -78,16 +78,14 @@ export const iimIndoreAdmissionProcess202729: BlogPost = {
     { kind: "p", text: "Read the full processes: [IIM Ahmedabad](/blog/iim-ahmedabad-admission-process-2027-29), [IIM Bangalore](/blog/iim-bangalore-admission-process-2027-29), [IIM Calcutta](/blog/iim-calcutta-admission-process-2027-29), [IIM Lucknow](/blog/iim-lucknow-admission-process-2027-29) and [IIM Kozhikode](/blog/iim-kozhikode-admission-process-2027-29)." },
   ],
   faq: [
-    { q: "What CAT percentile do I need for IIM Indore?", a: "A General or EWS candidate needs at least 90 overall and 80 in each of VARC, DILR and QA. These are minimums; PI calls usually need more." },
+    { q: "What CAT percentile do I need for IIM Indore?", a: "A General or EWS candidate needs at least 90 overall and 80 in each of VARC, DILR and QA. These are minimums; the PI shortlist is decided by the composite score." },
     { q: "How much do Class 10 and 12 marks matter at IIM Indore?", a: "A lot at the shortlist: Class 12 carries 25 points and Class 10 carries 10, out of 100. In the final score they carry 5 each." },
     { q: "Does IIM Indore give weight to work experience?", a: "Only a little: 0 to 3 points at the PI shortlist, and none in the final score." },
     { q: "How much does the interview count at IIM Indore?", a: "45 of 100 in the final score, the largest single component. CAT counts 40, with VARC at 20 and DILR and QA at 10 each." },
   ],
   sources: [
-    { title: "KollegeApply: IIM Indore PGP admission policy 2027-29 released (27 November 2026)", url: "https://news.kollegeapply.com/news/iim-indore-pgp-admission-2027-29-cat-cutoff", note: "Cut-offs, shortlist and final weights, eligibility, dates" },
-    { title: "Careers360: IIM Indore's MBA cut-off stays at 90th percentile; three-stage selection (28 November 2026)", url: "https://news.careers360.com/cat-iim-indore-mba-admission-policy-2027-29-out-three-stage-selection-cutoffs-percentiles-interview-pgp-management", note: "Cut-offs and final composite score weights" },
-    { title: "MatchToCollege: IIM Indore PGP 2027-29 admission policy out, CAT 2026 cut-offs unchanged (30 November 2026)", url: "https://matchtocollege.com/news-and-updates/iim-indore-pgp-2027-29-admission-policy-cat-2026-cutoffs-unchanged", note: "Cut-offs unchanged from last year" },
+    { title: "IIM Indore: Admissions Procedure, PGP 2027-29 Batch (PDF)", url: "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf", note: "Cut-offs, shortlist and final weights, eligibility, dates" },
   ],
   verifyNote:
-    "Read 15 Dec 2026. Official IIM Indore PGP 2027-29 policy PDF not fetched (iimidr.ac.in had only 2026-28 PDF in results). Stage 1 table: KollegeApply and Careers360 agree. Stage 2 weights (10/25/16/16/23/7/0-3, sum 100): KollegeApply only (Careers360 lists components without numbers). Final weights (5/5/20/10/10/45/5): KollegeApply; Careers360 agrees on VARC 20, DILR 10, QA 10, PI 45, diversity 5, Class 10/12 garbled but appear 5 each. Eligibility, final-year, CA/CS/ICWA/FIAI, dates (June 30 2027 degree, Dec 31 2027 marksheet, PI shortlist Jan 2027): KollegeApply. 'Cut-offs unchanged': MatchToCollege headline. Result date: CAT bulletin first week Jan 2027 (our cat.ts). Comparison columns for other IIMs from our earlier posts. PI format/cities not in sources - omitted.",
+    "16 Dec 2026: figures checked against the official IIM Indore PGP 2027-29 PDF; removed the same-as-last-year line and non-official sources.",
 };

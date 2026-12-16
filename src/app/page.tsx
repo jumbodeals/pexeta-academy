@@ -25,7 +25,7 @@ export default function Home() {
             <p className="text-sm font-bold text-brand">{s.code}</p>
             <h2 className="mt-1 text-lg font-bold">{s.name}</h2>
             <p className="mt-2 text-sm text-muted">{s.blurb}</p>
-            <p className="mt-3 text-sm font-semibold">{chapterCount(s)} chapters · {s.questions} questions · {s.minutes} minutes</p>
+            <p className="mt-3 text-sm font-semibold">{chapterCount(s)} chapters</p>
           </Link>
         ))}
       </section>

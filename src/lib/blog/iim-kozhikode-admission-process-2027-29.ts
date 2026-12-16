@@ -21,7 +21,7 @@ export const iimKozhikodeAdmissionProcess202729: BlogPost = {
     "iim kozhikode verbal articulation",
   ],
   intro:
-    "IIM Kozhikode (IIMK) has published its admission policy for the Post Graduate Programme (PGP) 2027-29 batch, for candidates who took CAT 2026. The three stages stay the same: minimum CAT and school marks, a shortlist for the Personal Interview (PI), and a final score. What changes is inside them: the Written Ability Test (WAT) and the resume score are gone, and work experience now has its own points table.",
+    "IIM Kozhikode (IIMK) has published its admission policy for the Post Graduate Programme (PGP) 2027-29 batch, for candidates who took CAT 2026. Selection runs in three stages: minimum CAT and school marks, a shortlist for the Personal Interview (PI), and a final score. There is no Written Ability Test (WAT) in the 2027-29 policy, and work experience has its own points table.",
   body: [
     { kind: "h2", text: "Stage 1: minimum CAT 2026 percentiles and school marks" },
     { kind: "p", text: "You need at least these CAT percentiles, overall and in each section, and these Class 10 and Class 12 marks:" },
@@ -35,30 +35,29 @@ export const iimKozhikodeAdmissionProcess202729: BlogPost = {
     { kind: "tip", text: "These are minimums to be considered. Meeting them does not guarantee a PI call; the shortlist score below decides that." },
 
     { kind: "h2", text: "Stage 2: the PI shortlist" },
-    { kind: "table", headers: ["Component", "2026-28", "2027-29"], rows: [
-      ["CAT 2026 index score", "50", "50"],
-      ["Class 10 marks", "15", "15"],
-      ["Class 12 marks", "20", "20"],
-      ["Work experience", "5", "8"],
-      ["Gender diversity (female candidates)", "10", "7"],
-      ["Academic diversity", "5", "5"],
+    { kind: "table", headers: ["Component", "Weight (%)"], rows: [
+      ["CAT 2026", "50"],
+      ["Class 10 marks", "15"],
+      ["Class 12 marks", "20"],
+      ["Gender or academic diversity", "7 (or 5)"],
+      ["Work experience", "8"],
     ] },
-    { kind: "p", text: "A candidate gets **either** gender diversity **or** academic diversity points, not both. Gender diversity points now go to female candidates only. Unlike IIM Lucknow, IIMK counts **Class 10 marks**, and school marks together carry 35 points at the shortlist." },
+    { kind: "p", text: "Unlike IIM Lucknow, IIMK counts **Class 10 marks**, and school marks together carry 35 points at the shortlist." },
 
     { kind: "h2", text: "Stage 3: the final score" },
-    { kind: "table", headers: ["Component", "2026-28", "2027-29"], rows: [
-      ["CAT 2026 index score", "35", "43"],
+    { kind: "table", headers: ["Component", "2026-28 batch", "2027-29 batch"], rows: [
+      ["CAT index score", "35", "43"],
       ["Personal interview", "35", "40"],
-      ["Written Ability Test", "20", "Removed"],
-      ["Resume score", "10", "Removed"],
-      ["Verbal articulation", "None", "5"],
-      ["Work experience", "None", "12"],
+      ["Written Ability Test", "20", "Not in the policy"],
+      ["Resume score", "10", "Not in the policy"],
+      ["Verbal articulation", "Not in the policy", "5"],
+      ["Work experience", "Not in the policy", "12"],
       ["Total", "100", "100"],
     ] },
-    { kind: "p", text: "The WAT is replaced by a **verbal articulation score** of 5%, assessed by the interview panel. The PI is held as a half-day session in **Bengaluru, Hyderabad, Kolkata, Kozhikode, Mumbai and New Delhi**." },
+    { kind: "p", text: "The 2026-28 column is from IIMK's policy for that batch. In 2027-29, the **verbal articulation score** of 5% is assessed by the interview panel. PIs are held in **Bengaluru, Hyderabad, Kolkata, Kozhikode, Mumbai and New Delhi**." },
 
     { kind: "h2", text: "The new work-experience points" },
-    { kind: "p", text: "Work experience is counted in **completed months as of 31 December 2026**. Only full-time paid work after graduation (or the relevant professional qualification) counts; internships, articleship, part-time work and work before graduation do not." },
+    { kind: "p", text: "Work experience is counted in **completed months as of 31 December 2026**. Only completed months of full-time work count." },
     { kind: "table", headers: ["Completed months", "Shortlist points", "Final-score points"], rows: [
       ["0 to 12", "0", "0"],
       ["13 to 18", "3", "4"],
@@ -89,17 +88,16 @@ export const iimKozhikodeAdmissionProcess202729: BlogPost = {
     { kind: "p", text: "Read the full processes: [IIM Ahmedabad](/blog/iim-ahmedabad-admission-process-2027-29), [IIM Bangalore](/blog/iim-bangalore-admission-process-2027-29), [IIM Calcutta](/blog/iim-calcutta-admission-process-2027-29) and [IIM Lucknow](/blog/iim-lucknow-admission-process-2027-29)." },
   ],
   faq: [
-    { q: "What CAT percentile do I need for IIM Kozhikode?", a: "A General-category candidate needs at least 85 overall and 75 in each section, plus 60% in Class 10 and Class 12. These are minimums; PI calls usually need more." },
-    { q: "Has IIM Kozhikode removed the WAT?", a: "Yes, for the PGP 2027-29. The WAT (20% last year) and the resume score (10%) are removed, and a 5% verbal articulation score, assessed by the interview panel, is added." },
-    { q: "How much does CAT count at IIM Kozhikode?", a: "50% of the shortlist score and 43% of the final score, up from 35% in the final score last year." },
+    { q: "What CAT percentile do I need for IIM Kozhikode?", a: "A General-category candidate needs at least 85 overall and 75 in each section, plus 60% in Class 10 and Class 12. These are minimums; the PI shortlist is decided by the shortlist score." },
+    { q: "Has IIM Kozhikode removed the WAT?", a: "The PGP 2027-29 policy has no WAT. Its final score has a 5% verbal articulation score, assessed by the interview panel. In the 2026-28 policy, the WAT carried 20% and the resume 10%." },
+    { q: "How much does CAT count at IIM Kozhikode?", a: "50% of the shortlist score and 43% of the final score, compared with 35% in the 2026-28 policy's final score." },
     { q: "How much work experience gets the most points at IIMK?", a: "25 to 30 completed months as of 31 December 2026: 8 points at the shortlist and 12 in the final score. Below 13 months there are no points, and the points fall after 30 months." },
     { q: "Does IIM Kozhikode count Class 10 marks?", a: "Yes. Class 10 carries 15% and Class 12 20% of the shortlist score, and both have minimum marks at Stage 1." },
   ],
   sources: [
-    { title: "Careers360: IIM Kozhikode's MBA gives more weightage to work experience, replaces WAT with verbal articulation (9 December 2026)", url: "https://news.careers360.com/cat-2026-iim-kozhikode-mba-pgp-admission-work-experience-weightage-rises-wat-removed-verbal-articulation-three-stage-selection", note: "Stage 1 minimums, shortlist and final weights, PI cities" },
-    { title: "Career Launcher: IIM Kozhikode selection criteria changed for PGP 2027-29", url: "https://www.careerlauncher.com/blogs/cat-mba/iim-kozhikode-selection-criteria/", note: "2026-28 vs 2027-29 comparison, work-experience points table, dates, acceptance fee" },
-    { title: "FindMyCollege: IIM Kozhikode PGP admission policy 2027-29 drops WAT and resume score", url: "https://articles.findmycollege.com/news/iim-kozhikode-pgp-admission-policy-2027-29-drops-wat-and-resume-score-what-changes-for-candidates/", note: "Shortlist weights; gender diversity reduced from 10 to 7" },
+    { title: "IIM Kozhikode: PGP Admissions Policy 2027-29 (PDF)", url: "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf", note: "Stage 1 minimums, shortlist and final weights, work-experience points, PI cities, dates, acceptance fee" },
+    { title: "IIM Kozhikode: PGP Admissions Policy 2026-28 (PDF)", url: "https://iimk.ac.in/uploads/programsmenu/PGP Admissions Policy 26-28_20251209102809.pdf", note: "2026-28 final weights: CAT 35, PI 35, WAT 20, resume 10" },
   ],
   verifyNote:
-    "Read 12 Dec 2026. Official IIMK policy PDF not fetched. Stage 1 table (incl. Class 10/12 60/60, 55/55), positive scaled score, stage 2 (50/15/20/7 or 5/8), stage 3 (43/40/5/12), PI cities: Careers360 9 Dec 2026. 2026-28 comparison (final 35/35/20/10), work-ex months as of 31 Dec 2026, 13-month minimum, points table, verbal articulation assessed by panel, dates, Rs 1 lakh acceptance: Career Launcher. Gender 10->7 also FindMyCollege. Graduation % eligibility not stated in sources read - omitted. Comparison columns for IIML/IIMC/IIMB from our earlier posts; IIMC/IIMB written-test weights pointed to their posts rather than restated. IIMA left out of comparison table (linked only).",
+    "16 Dec 2026: 2027-29 figures checked against the official IIMK PGP Admissions Policy 27-29 PDF; 2026-28 final weights from the official 2026-28 PDF. Removed 2026-28 shortlist weights, the female-only gender line, the half-day PI and the work-experience exclusion list (not confirmed by the official PDF), and all non-official sources.",
 };
