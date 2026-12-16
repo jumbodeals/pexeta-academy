@@ -23,7 +23,7 @@ export const iimAmritsarAdmissionProcess202729: BlogPost = {
     "IIM Amritsar has published its admission policy for the MBA batch of 2027-29, based on CAT 2026. Selection runs in two stages: a shortlist on minimum CAT percentiles and a pre-interview score, then a post-interview score. The final rank combines the two.",
   body: [
     { kind: "h2", text: "Stage 1: minimum CAT 2026 percentiles" },
-    { kind: "p", text: "You must meet the overall minimum and each sectional minimum. Unlike many IIMs, Amritsar sets a different sectional minimum for DILR than for QA and VARC:" },
+    { kind: "p", text: "You must meet the overall minimum and each sectional minimum. The DILR minimum is lower than the QA and VARC minimums in most categories:" },
     { kind: "table", headers: ["Category", "Overall", "QA", "DILR", "VARC"], rows: [
       ["General", "90", "80", "75", "80"],
       ["EWS", "90", "80", "75", "77"],
@@ -43,7 +43,7 @@ export const iimAmritsarAdmissionProcess202729: BlogPost = {
       ["Gender diversity", "10%"],
       ["Graduation", "5%"],
     ] },
-    { kind: "p", text: "Class 10 and Class 12 percentages are divided by the 90th-percentile score of your board, so a strong score on a strictly marked board is not penalised. Graduation marks are converted to points:" },
+    { kind: "p", text: "Class 10 and Class 12 percentages are divided by the 90th-percentile score of your board, which puts students from different boards on a common scale. Graduation marks are converted to points:" },
     { kind: "table", headers: ["Graduation marks", "Points (out of 5)"], rows: [
       ["Up to 55%", "0"],
       ["55.01% to 65%", "1"],
