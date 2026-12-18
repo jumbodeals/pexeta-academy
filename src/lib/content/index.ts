@@ -7,9 +7,10 @@ import { varcParaJumbles } from "./varc-para-jumbles";
 import { qaRatioProportion } from "./qa-ratio-proportion";
 import { varcOddSentenceOut } from "./varc-odd-sentence-out";
 import { qaAverages } from "./qa-averages";
+import { dilrArrangements } from "./dilr-arrangements";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, varcParaJumbles, varcOddSentenceOut];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, varcParaJumbles, varcOddSentenceOut, dilrArrangements];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
