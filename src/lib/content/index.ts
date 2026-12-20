@@ -9,9 +9,10 @@ import { varcOddSentenceOut } from "./varc-odd-sentence-out";
 import { qaAverages } from "./qa-averages";
 import { dilrArrangements } from "./dilr-arrangements";
 import { qaMixturesAlligations } from "./qa-mixtures-alligations";
+import { varcParaSummary } from "./varc-para-summary";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, varcParaJumbles, varcOddSentenceOut, dilrArrangements];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, varcParaJumbles, varcOddSentenceOut, varcParaSummary, dilrArrangements];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);

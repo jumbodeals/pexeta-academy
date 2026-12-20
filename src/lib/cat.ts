@@ -2,7 +2,7 @@
 // Rule: every date or rule shown here comes from an official notice or is credited to its source.
 import type { Source } from "./types";
 
-export const CAT_CHECKED = "2026-12-19"; // date the facts below were last checked
+export const CAT_CHECKED = "2026-12-20"; // date the facts below were last checked
 
 export const OFFICIAL_SITE = "https://iimcat.ac.in";
 
@@ -39,7 +39,8 @@ export type Update = {
 
 /** Newest first. Add one row whenever the official site posts a notice. */
 export const CAT_2026_UPDATES: Update[] = [
-  { date: "2026-12-15", title: "Final answer key and result awaited", detail: "IIM Indore has not yet announced the date of the final answer key or the result. The CAT 2026 bulletin says the result is likely by the first week of January 2027. Check iimcat.ac.in for the official notice.", status: "next", source: "bulletin" },
+  { date: "2026-12-20", title: "Result awaited", detail: "IIM Indore has not yet announced the result date on iimcat.ac.in. The CAT 2026 bulletin says the result is likely by the first week of January 2027.", status: "next", source: "bulletin" },
+  { date: "2026-12-17", title: "Final answer key released", detail: "IIM Indore issued a media release on the final answer key dated 17 December 2026, and the final answer key is available through the \"Candidate Response / Final Answer Key\" login on iimcat.ac.in.", status: "done", source: "official" },
   { date: "2026-12-10", title: "Objection window closed", detail: "The window to raise objections to the provisional answer key ran from 12 noon on 8 December to 11:55 p.m. on 10 December 2026. Scrutiny of the objections began on 11 December.", status: "done", source: "official" },
   { date: "2026-12-03", title: "Provisional answer key and response sheets released", detail: "IIM Indore released the CAT 2026 provisional answer key and candidates' response sheets on 3 December 2026, inside each candidate's login on iimcat.ac.in.", status: "done", source: "official" },
   { date: "2026-11-29", title: "CAT 2026 held", detail: "The test was held on Sunday, 29 November 2026, in three sessions.", status: "done", source: "bulletin" },
