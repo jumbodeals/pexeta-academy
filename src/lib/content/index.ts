@@ -11,9 +11,10 @@ import { dilrArrangements } from "./dilr-arrangements";
 import { qaMixturesAlligations } from "./qa-mixtures-alligations";
 import { varcParaSummary } from "./varc-para-summary";
 import { dilrVennDiagrams } from "./dilr-venn-diagrams";
+import { qaTimeWork } from "./qa-time-work";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, varcParaJumbles, varcOddSentenceOut, varcParaSummary, dilrArrangements, dilrVennDiagrams];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, qaTimeWork, varcParaJumbles, varcOddSentenceOut, varcParaSummary, dilrArrangements, dilrVennDiagrams];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
