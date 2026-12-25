@@ -10,7 +10,7 @@ export const iimIndoreAdmissionProcess202729: BlogPost = {
     "IIM Indore, which ran CAT 2026, keeps its 90 percentile overall and 80 sectional minimums for the PGP 2027-29. Class 12 marks carry 25 points at the shortlist, more than any single CAT section, and the interview carries 45 of 100 in the final score.",
   category: "admissions",
   datePublished: "2026-12-15",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-25",
   readMinutes: 5,
   keywords: [
     "iim indore admission criteria 2027",
@@ -62,7 +62,7 @@ export const iimIndoreAdmissionProcess202729: BlogPost = {
 
     { kind: "h2", text: "Key dates" },
     { kind: "ul", items: [
-      "CAT 2026 result: IIM Indore has not yet announced the date; the CAT bulletin says the first week of January 2027. Track it on our [CAT 2026 updates page](/cat/updates).",
+      "CAT 2026 result: declared on 23 December 2026. See our [CAT 2026 updates page](/cat/updates).",
       "PI shortlist: January 2027.",
       "Degree completion certificate: by 30 June 2027; final marksheet by 31 December 2027.",
     ] },

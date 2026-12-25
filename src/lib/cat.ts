@@ -2,7 +2,7 @@
 // Rule: every date or rule shown here comes from an official notice or is credited to its source.
 import type { Source } from "./types";
 
-export const CAT_CHECKED = "2026-12-24"; // date the facts below were last checked
+export const CAT_CHECKED = "2026-12-25"; // date the facts below were last checked
 
 export const OFFICIAL_SITE = "https://iimcat.ac.in";
 
@@ -12,6 +12,11 @@ export const CAT_SOURCES: Record<string, Source> = {
     title: "CAT 2026 Information Bulletin (IIMs, July 2026)",
     url: "https://iimcat.ac.in",
     note: "published on the official CAT website",
+  },
+  resultNews: {
+    title: "Shiksha: CAT 2026 result out, 12 candidates score 100 percentile (23 Dec 2026)",
+    url: "https://www.shiksha.com/news/mba-cat-2026-result-out-12-candidates-score-100-percentile-highest-from-state-blogId-249878",
+    note: "reports IIM Indore's result declaration and media release",
   },
 };
 
@@ -24,7 +29,7 @@ export const CAT_2026_FACTS: FactRow[] = [
   { item: "Mode", detail: "Computer-based test in about 170 cities", source: "bulletin" },
   { item: "Eligibility", detail: "Bachelor's degree with at least 50% marks or equivalent CGPA (45% for SC, ST and PwBD candidates)", source: "bulletin" },
   { item: "Application fee", detail: "₹2,700; ₹1,350 for SC, ST and PwBD candidates", source: "bulletin" },
-  { item: "Result", detail: "Likely to be declared by the first week of January 2027 (as stated in the bulletin)", source: "bulletin" },
+  { item: "Result", detail: "Declared on 23 December 2026; scorecards are in each candidate's login on iimcat.ac.in", source: "resultNews" },
   { item: "Score validity", detail: "Valid only till 31 December 2027", source: "bulletin" },
   { item: "Help desk", detail: "1800 210 0175", source: "bulletin" },
 ];
@@ -39,7 +44,7 @@ export type Update = {
 
 /** Newest first. Add one row whenever the official site posts a notice. */
 export const CAT_2026_UPDATES: Update[] = [
-  { date: "2026-12-20", title: "Result awaited", detail: "IIM Indore has not yet announced the result date on iimcat.ac.in. The CAT 2026 bulletin says the result is likely by the first week of January 2027.", status: "next", source: "bulletin" },
+  { date: "2026-12-23", title: "Result declared", detail: "IIM Indore declared the CAT 2026 result on 23 December 2026, earlier than the bulletin's first-week-of-January timeline. Scorecards can be downloaded from the candidate login on iimcat.ac.in. As reported from IIM Indore's media release, 12 candidates scored 100 percentile and 24 scored 99.99 percentile. Individual IIMs now announce their own shortlists.", status: "done", source: "resultNews" },
   { date: "2026-12-17", title: "Final answer key released", detail: "IIM Indore issued a media release on the final answer key dated 17 December 2026, and the final answer key is available through the \"Candidate Response / Final Answer Key\" login on iimcat.ac.in.", status: "done", source: "official" },
   { date: "2026-12-10", title: "Objection window closed", detail: "The window to raise objections to the provisional answer key ran from 12 noon on 8 December to 11:55 p.m. on 10 December 2026. Scrutiny of the objections began on 11 December.", status: "done", source: "official" },
   { date: "2026-12-03", title: "Provisional answer key and response sheets released", detail: "IIM Indore released the CAT 2026 provisional answer key and candidates' response sheets on 3 December 2026, inside each candidate's login on iimcat.ac.in.", status: "done", source: "official" },

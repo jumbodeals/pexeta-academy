@@ -33,7 +33,7 @@ export default function CatUpdates() {
           <p className="mt-1" style={{ margin: "0.25rem 0 0" }}>{u.detail}</p>
         </div>
       ))}
-      <p>The bulletin says the result is likely to be declared by the first week of January 2027.</p>
+      <p>The CAT 2026 result was declared on 23 December 2026. Scorecards are available in each candidate&apos;s login on the official CAT website.</p>
 
       <h2 id="timeline">Timeline so far</h2>
       <div className="overflow-x-auto">
