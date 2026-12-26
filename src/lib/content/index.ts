@@ -15,9 +15,10 @@ import { dilrTables } from "./dilr-tables";
 import { dilrGroupingSelection } from "./dilr-grouping-selection";
 import { qaTimeWork } from "./qa-time-work";
 import { qaTimeSpeedDistance } from "./qa-time-speed-distance";
+import { qaLinearEquations } from "./qa-linear-equations";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, qaTimeWork, qaTimeSpeedDistance, varcParaJumbles, varcOddSentenceOut, varcParaSummary, dilrArrangements, dilrVennDiagrams, dilrTables, dilrGroupingSelection];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, qaTimeWork, qaTimeSpeedDistance, qaLinearEquations, varcParaJumbles, varcOddSentenceOut, varcParaSummary, dilrArrangements, dilrVennDiagrams, dilrTables, dilrGroupingSelection];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
