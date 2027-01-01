@@ -19,11 +19,12 @@ import { qaLinearEquations } from "./qa-linear-equations";
 import { qaQuadraticEquations } from "./qa-quadratic-equations";
 import { varcSentencePlacement } from "./varc-sentence-placement";
 import { dilrScheduling } from "./dilr-scheduling";
+import { dilrGamesTournaments } from "./dilr-games-tournaments";
 import { varcReadingComprehension } from "./varc-reading-comprehension";
 import { qaInequalitiesModulus } from "./qa-inequalities-modulus";
 import { SECTIONS } from "../cat";
 
-export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, qaTimeWork, qaTimeSpeedDistance, qaLinearEquations, qaQuadraticEquations, qaInequalitiesModulus, varcParaJumbles, varcOddSentenceOut, varcParaSummary, varcSentencePlacement, dilrArrangements, dilrVennDiagrams, dilrTables, dilrGroupingSelection, dilrScheduling, varcReadingComprehension];
+export const CONTENT: ChapterContent[] = [qaPercentages, qaProfitLossDiscount, qaInterest, qaRatioProportion, qaAverages, qaMixturesAlligations, qaTimeWork, qaTimeSpeedDistance, qaLinearEquations, qaQuadraticEquations, qaInequalitiesModulus, varcParaJumbles, varcOddSentenceOut, varcParaSummary, varcSentencePlacement, dilrArrangements, dilrVennDiagrams, dilrTables, dilrGroupingSelection, dilrScheduling, dilrGamesTournaments, varcReadingComprehension];
 
 export function getContent(section: string, chapter: string) {
   return CONTENT.find((c) => c.section === section && c.chapter === chapter);
